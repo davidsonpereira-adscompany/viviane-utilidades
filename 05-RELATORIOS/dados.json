@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-02T07:10:00-03:00",
+  "atualizado_em": "2026-12-03T07:08:40-03:00",
   "fonte": "Gerenciador de Anúncios (Meta) — conta 1848623876583730",
   "campanha": {
     "id": "23859297175620795",
@@ -1015,7 +1015,7 @@
       "campanhas": {
         "A | Vestidos": {
           "investido": 0.0,
-          "conversas": 1,
+          "conversas": 0,
           "alcance": 0
         },
         "B | Masculino": {
@@ -1985,7 +1985,7 @@
         },
         "E | Black Ofertas com preço": {
           "investido": 0.0,
-          "conversas": 1,
+          "conversas": 0,
           "alcance": 0
         }
       },
@@ -2056,7 +2056,7 @@
         },
         "D | Esquenta Black": {
           "investido": 0.0,
-          "conversas": 1,
+          "conversas": 0,
           "alcance": 0
         },
         "E | Black Ofertas com preço": {
@@ -2094,7 +2094,7 @@
         },
         "D | Esquenta Black": {
           "investido": 0.0,
-          "conversas": 1,
+          "conversas": 0,
           "alcance": 0
         },
         "E | Black Ofertas com preço": {
@@ -2146,6 +2146,44 @@
     },
     {
       "data": "2026-12-02",
+      "investido": 0,
+      "conversas": 0,
+      "alcance": 0,
+      "impressoes": 0,
+      "cliques": 0,
+      "engajamentos": 0,
+      "campanhas": {
+        "A | Vestidos": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "B | Masculino": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "C | Família e Confiança": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "D | Esquenta Black": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "E | Black Ofertas com preço": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        }
+      },
+      "vendas": null,
+      "valor_vendido": null
+    },
+    {
+      "data": "2026-12-03",
       "investido": 0,
       "conversas": 0,
       "alcance": 0,
@@ -2564,40 +2602,41 @@
     "2026-11-29T07:11:32-03:00",
     "2026-11-30T07:30:00-03:00",
     "2026-12-01T07:08:22-03:00",
-    "2026-12-02T07:10:00-03:00"
+    "2026-12-02T07:10:00-03:00",
+    "2026-12-03T07:08:40-03:00"
   ],
-  "leitura": "<strong>A campanha de Black Novembro está em pausa desde o fim da fase de ofertas, no dia 27/11.</strong> Desde o início, em 07/10, já investimos R$ 1.393,53 e isso gerou 128 conversas iniciadas no WhatsApp, a um custo médio de R$ 10,89 por conversa; ontem (01/12) não houve investimento, porque está tudo pausado no momento. Enquanto esteve no ar, o grupo D | Esquenta Black foi o que mais trouxe gente para conversar; o próximo passo é a gente combinar com você os próximos passos dessa campanha.",
+  "leitura": "<strong>Campanha pausada desde 27/11, sem investimento ontem.</strong> Desde o início em 07/10 já investimos R$ 1.393,53 e geramos 128 conversas iniciadas no WhatsApp, com custo médio de R$ 10,89 por conversa. O grupo B | Masculino foi o que mais trouxe gente para conversar, com 54 conversas no período. Próximo passo: validar com o gestor se é hora de retomar o impulso ou seguir direto para a nova fase de fim de ano.",
   "alcance_unico": {
-    "ate": "2026-12-02",
+    "ate": "2026-12-03",
     "7": {
-      "alcance": 593,
-      "impressoes": 992,
+      "alcance": 0,
+      "impressoes": 0,
       "grupos": {
         "A | Vestidos": 0,
         "B | Masculino": 0,
         "C | Família e Confiança": 0,
-        "D | Esquenta Black": 508,
-        "E | Black Ofertas com preço": 146
+        "D | Esquenta Black": 0,
+        "E | Black Ofertas com preço": 0
       }
     },
     "14": {
-      "alcance": 4066,
-      "impressoes": 28255,
+      "alcance": 3861,
+      "impressoes": 24195,
       "grupos": {
         "A | Vestidos": 0,
         "B | Masculino": 0,
         "C | Família e Confiança": 0,
-        "D | Esquenta Black": 3441,
-        "E | Black Ofertas com preço": 1927
+        "D | Esquenta Black": 3280,
+        "E | Black Ofertas com preço": 1811
       }
     },
     "30": {
       "alcance": 9085,
       "impressoes": 86898,
       "grupos": {
-        "A | Vestidos": 0,
-        "B | Masculino": 0,
-        "C | Família e Confiança": 0,
+        "A | Vestidos": 1292,
+        "B | Masculino": 2852,
+        "C | Família e Confiança": 2227,
         "D | Esquenta Black": 5913,
         "E | Black Ofertas com preço": 4809
       }
