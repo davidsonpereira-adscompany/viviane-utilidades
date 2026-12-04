@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-03T07:08:40-03:00",
+  "atualizado_em": "2026-12-04T07:10:00-03:00",
   "fonte": "Gerenciador de Anúncios (Meta) — conta 1848623876583730",
   "campanha": {
     "id": "23859297175620795",
@@ -1015,7 +1015,7 @@
       "campanhas": {
         "A | Vestidos": {
           "investido": 0.0,
-          "conversas": 0,
+          "conversas": 1,
           "alcance": 0
         },
         "B | Masculino": {
@@ -1985,7 +1985,7 @@
         },
         "E | Black Ofertas com preço": {
           "investido": 0.0,
-          "conversas": 0,
+          "conversas": 1,
           "alcance": 0
         }
       },
@@ -2056,7 +2056,7 @@
         },
         "D | Esquenta Black": {
           "investido": 0.0,
-          "conversas": 0,
+          "conversas": 1,
           "alcance": 0
         },
         "E | Black Ofertas com preço": {
@@ -2094,7 +2094,7 @@
         },
         "D | Esquenta Black": {
           "investido": 0.0,
-          "conversas": 0,
+          "conversas": 1,
           "alcance": 0
         },
         "E | Black Ofertas com preço": {
@@ -2219,17 +2219,75 @@
       },
       "vendas": null,
       "valor_vendido": null
+    },
+    {
+      "data": "2026-12-04",
+      "investido": 0,
+      "conversas": 0,
+      "alcance": 0,
+      "impressoes": 0,
+      "cliques": 0,
+      "engajamentos": 0,
+      "campanhas": {
+        "A | Vestidos": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "B | Masculino": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "C | Família e Confiança": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "D | Esquenta Black": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "E | Black Ofertas com preço": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        }
+      },
+      "vendas": null,
+      "valor_vendido": null
     }
   ],
   "grupos": [
     {
-      "id": "23859297181030795",
-      "nome": "A | Vestidos | Mulheres 25-50 | São Desidério + Sítio Grande 15km",
-      "investido": 147.07,
-      "conversas": 10,
-      "alcance": 5527,
-      "impressoes": 16793,
-      "cliques": 96,
+      "id": "23859954102110795",
+      "nome": "E | Black Ofertas com preço | 25-55 | São Desidério + Sítio Grande 15km",
+      "investido": 210.84,
+      "conversas": 17,
+      "alcance": 4809,
+      "impressoes": 26564,
+      "cliques": 157,
+      "status": "CAMPAIGN_PAUSED"
+    },
+    {
+      "id": "23859953354200795",
+      "nome": "D | Esquenta Black | 25-55 | São Desidério + Sítio Grande 15km",
+      "investido": 411.09,
+      "conversas": 25,
+      "alcance": 5913,
+      "impressoes": 47508,
+      "cliques": 330,
+      "status": "CAMPAIGN_PAUSED"
+    },
+    {
+      "id": "23859297183560795",
+      "nome": "C | Família e Confiança | 25-55 | São Desidério + Sítio Grande 15km",
+      "investido": 189.91,
+      "conversas": 22,
+      "alcance": 6479,
+      "impressoes": 18769,
+      "cliques": 116,
       "status": "PAUSED"
     },
     {
@@ -2243,34 +2301,14 @@
       "status": "PAUSED"
     },
     {
-      "id": "23859297183560795",
-      "nome": "C | Família e Confiança | 25-55 | São Desidério + Sítio Grande 15km",
-      "investido": 189.91,
-      "conversas": 22,
-      "alcance": 6479,
-      "impressoes": 18769,
-      "cliques": 116,
+      "id": "23859297181030795",
+      "nome": "A | Vestidos | Mulheres 25-50 | São Desidério + Sítio Grande 15km",
+      "investido": 147.07,
+      "conversas": 10,
+      "alcance": 5527,
+      "impressoes": 16793,
+      "cliques": 96,
       "status": "PAUSED"
-    },
-    {
-      "id": "23859953354200795",
-      "nome": "D | Esquenta Black | 25-55 | São Desidério + Sítio Grande 15km",
-      "investido": 411.09,
-      "conversas": 25,
-      "alcance": 5913,
-      "impressoes": 47508,
-      "cliques": 330,
-      "status": "CAMPAIGN_PAUSED"
-    },
-    {
-      "id": "23859954102110795",
-      "nome": "E | Black Ofertas com preço | 25-55 | São Desidério + Sítio Grande 15km",
-      "investido": 210.84,
-      "conversas": 17,
-      "alcance": 4809,
-      "impressoes": 26564,
-      "cliques": 157,
-      "status": "CAMPAIGN_PAUSED"
     }
   ],
   "anuncios": [
@@ -2603,11 +2641,12 @@
     "2026-11-30T07:30:00-03:00",
     "2026-12-01T07:08:22-03:00",
     "2026-12-02T07:10:00-03:00",
-    "2026-12-03T07:08:40-03:00"
+    "2026-12-03T07:08:40-03:00",
+    "2026-12-04T07:10:00-03:00"
   ],
-  "leitura": "<strong>Campanha pausada desde 27/11, sem investimento ontem.</strong> Desde o início em 07/10 já investimos R$ 1.393,53 e geramos 128 conversas iniciadas no WhatsApp, com custo médio de R$ 10,89 por conversa. O grupo B | Masculino foi o que mais trouxe gente para conversar, com 54 conversas no período. Próximo passo: validar com o gestor se é hora de retomar o impulso ou seguir direto para a nova fase de fim de ano.",
+  "leitura": "<strong>Sua campanha está parada desde 27/11 e precisa ser reativada.</strong> De 07/10 até 26/11 ela investiu R$ 1.393,53 e trouxe 128 conversas iniciadas no WhatsApp, a um custo médio de R$ 10,89 por conversa, com o grupo \"B | Masculino\" puxando o maior número de conversas. Desde então nenhum anúncio está no ar: o próximo passo é o gestor reativar os grupos da fase Black o quanto antes para não perder as vendas da Black Friday.",
   "alcance_unico": {
-    "ate": "2026-12-03",
+    "ate": "2026-12-04",
     "7": {
       "alcance": 0,
       "impressoes": 0,
@@ -2620,23 +2659,23 @@
       }
     },
     "14": {
-      "alcance": 3861,
-      "impressoes": 24195,
+      "alcance": 3689,
+      "impressoes": 20686,
       "grupos": {
         "A | Vestidos": 0,
         "B | Masculino": 0,
         "C | Família e Confiança": 0,
-        "D | Esquenta Black": 3280,
-        "E | Black Ofertas com preço": 1811
+        "D | Esquenta Black": 3138,
+        "E | Black Ofertas com preço": 1652
       }
     },
     "30": {
-      "alcance": 9085,
-      "impressoes": 86898,
+      "alcance": 8978,
+      "impressoes": 85120,
       "grupos": {
-        "A | Vestidos": 1292,
-        "B | Masculino": 2852,
-        "C | Família e Confiança": 2227,
+        "A | Vestidos": 1044,
+        "B | Masculino": 2714,
+        "C | Família e Confiança": 1973,
         "D | Esquenta Black": 5913,
         "E | Black Ofertas com preço": 4809
       }
