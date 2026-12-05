@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-04T07:10:00-03:00",
+  "atualizado_em": "2026-12-05T07:10:00-03:00",
   "fonte": "Gerenciador de Anúncios (Meta) — conta 1848623876583730",
   "campanha": {
     "id": "23859297175620795",
@@ -2257,6 +2257,44 @@
       },
       "vendas": null,
       "valor_vendido": null
+    },
+    {
+      "data": "2026-12-05",
+      "investido": 0,
+      "conversas": 0,
+      "alcance": 0,
+      "impressoes": 0,
+      "cliques": 0,
+      "engajamentos": 0,
+      "campanhas": {
+        "A | Vestidos": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "B | Masculino": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "C | Família e Confiança": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "D | Esquenta Black": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "E | Black Ofertas com preço": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        }
+      },
+      "vendas": null,
+      "valor_vendido": null
     }
   ],
   "grupos": [
@@ -2642,11 +2680,12 @@
     "2026-12-01T07:08:22-03:00",
     "2026-12-02T07:10:00-03:00",
     "2026-12-03T07:08:40-03:00",
-    "2026-12-04T07:10:00-03:00"
+    "2026-12-04T07:10:00-03:00",
+    "2026-12-05T07:10:00-03:00"
   ],
-  "leitura": "<strong>Sua campanha está parada desde 27/11 e precisa ser reativada.</strong> De 07/10 até 26/11 ela investiu R$ 1.393,53 e trouxe 128 conversas iniciadas no WhatsApp, a um custo médio de R$ 10,89 por conversa, com o grupo \"B | Masculino\" puxando o maior número de conversas. Desde então nenhum anúncio está no ar: o próximo passo é o gestor reativar os grupos da fase Black o quanto antes para não perder as vendas da Black Friday.",
+  "leitura": "<strong>A campanha está parada desde o fim de novembro.</strong> De 07/10 até agora foram R$ 1.393,53 investidos e 128 conversas iniciadas no WhatsApp (custo médio de R$ 10,89 por conversa), mas desde 27/11 os anúncios não estão rodando e não houve nenhum gasto nem pessoa alcançada nos últimos dias. Antes da pausa, o grupo <strong>B | Masculino</strong> foi o que trouxe mais gente até agora. Próximo passo: decidir com o gestor se reativamos algum grupo para não perder o movimento do fim de ano.",
   "alcance_unico": {
-    "ate": "2026-12-04",
+    "ate": "2026-12-05",
     "7": {
       "alcance": 0,
       "impressoes": 0,
@@ -2659,23 +2698,23 @@
       }
     },
     "14": {
-      "alcance": 3689,
-      "impressoes": 20686,
+      "alcance": 3318,
+      "impressoes": 16516,
       "grupos": {
         "A | Vestidos": 0,
         "B | Masculino": 0,
         "C | Família e Confiança": 0,
-        "D | Esquenta Black": 3138,
-        "E | Black Ofertas com preço": 1652
+        "D | Esquenta Black": 2841,
+        "E | Black Ofertas com preço": 1438
       }
     },
     "30": {
-      "alcance": 8978,
-      "impressoes": 85120,
+      "alcance": 8460,
+      "impressoes": 78631,
       "grupos": {
-        "A | Vestidos": 1044,
-        "B | Masculino": 2714,
-        "C | Família e Confiança": 1973,
+        "A | Vestidos": 537,
+        "B | Masculino": 1661,
+        "C | Família e Confiança": 972,
         "D | Esquenta Black": 5913,
         "E | Black Ofertas com preço": 4809
       }
