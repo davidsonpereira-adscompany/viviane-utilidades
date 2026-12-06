@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-05T07:10:00-03:00",
+  "atualizado_em": "2026-12-06T07:10:00-03:00",
   "fonte": "Gerenciador de Anúncios (Meta) — conta 1848623876583730",
   "campanha": {
     "id": "23859297175620795",
@@ -25,30 +25,30 @@
       "cliques": 2,
       "engajamentos": 7,
       "campanhas": {
-        "A | Vestidos": {
-          "investido": 2.42,
+        "E | Black Ofertas com preço": {
+          "investido": 0.0,
           "conversas": 0,
-          "alcance": 271
-        },
-        "B | Masculino": {
-          "investido": 3.23,
-          "conversas": 0,
-          "alcance": 335
-        },
-        "C | Família e Confiança": {
-          "investido": 2.39,
-          "conversas": 0,
-          "alcance": 262
+          "alcance": 0
         },
         "D | Esquenta Black": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
         },
-        "E | Black Ofertas com preço": {
-          "investido": 0.0,
+        "C | Família e Confiança": {
+          "investido": 2.39,
           "conversas": 0,
-          "alcance": 0
+          "alcance": 262
+        },
+        "B | Masculino": {
+          "investido": 3.23,
+          "conversas": 0,
+          "alcance": 335
+        },
+        "A | Vestidos": {
+          "investido": 2.42,
+          "conversas": 0,
+          "alcance": 271
         }
       },
       "vendas": null,
@@ -63,30 +63,30 @@
       "cliques": 14,
       "engajamentos": 23,
       "campanhas": {
-        "A | Vestidos": {
-          "investido": 12.09,
+        "E | Black Ofertas com preço": {
+          "investido": 0.0,
           "conversas": 0,
-          "alcance": 934
-        },
-        "B | Masculino": {
-          "investido": 8.35,
-          "conversas": 0,
-          "alcance": 661
-        },
-        "C | Família e Confiança": {
-          "investido": 9.96,
-          "conversas": 1,
-          "alcance": 615
+          "alcance": 0
         },
         "D | Esquenta Black": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
         },
-        "E | Black Ofertas com preço": {
-          "investido": 0.0,
+        "C | Família e Confiança": {
+          "investido": 9.96,
+          "conversas": 1,
+          "alcance": 615
+        },
+        "B | Masculino": {
+          "investido": 8.35,
           "conversas": 0,
-          "alcance": 0
+          "alcance": 661
+        },
+        "A | Vestidos": {
+          "investido": 12.09,
+          "conversas": 0,
+          "alcance": 934
         }
       },
       "vendas": null,
@@ -101,30 +101,30 @@
       "cliques": 9,
       "engajamentos": 12,
       "campanhas": {
-        "A | Vestidos": {
-          "investido": 5.61,
-          "conversas": 1,
-          "alcance": 450
-        },
-        "B | Masculino": {
-          "investido": 7.18,
+        "E | Black Ofertas com preço": {
+          "investido": 0.0,
           "conversas": 0,
-          "alcance": 521
-        },
-        "C | Família e Confiança": {
-          "investido": 5.03,
-          "conversas": 0,
-          "alcance": 223
+          "alcance": 0
         },
         "D | Esquenta Black": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
         },
-        "E | Black Ofertas com preço": {
-          "investido": 0.0,
+        "C | Família e Confiança": {
+          "investido": 5.03,
           "conversas": 0,
-          "alcance": 0
+          "alcance": 223
+        },
+        "B | Masculino": {
+          "investido": 7.18,
+          "conversas": 0,
+          "alcance": 521
+        },
+        "A | Vestidos": {
+          "investido": 5.61,
+          "conversas": 1,
+          "alcance": 450
         }
       },
       "vendas": null,
@@ -139,30 +139,30 @@
       "cliques": 20,
       "engajamentos": 26,
       "campanhas": {
-        "A | Vestidos": {
-          "investido": 9.53,
+        "E | Black Ofertas com preço": {
+          "investido": 0.0,
           "conversas": 0,
-          "alcance": 675
-        },
-        "B | Masculino": {
-          "investido": 21.82,
-          "conversas": 1,
-          "alcance": 1518
-        },
-        "C | Família e Confiança": {
-          "investido": 11.49,
-          "conversas": 1,
-          "alcance": 654
+          "alcance": 0
         },
         "D | Esquenta Black": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
         },
-        "E | Black Ofertas com preço": {
-          "investido": 0.0,
+        "C | Família e Confiança": {
+          "investido": 11.49,
+          "conversas": 1,
+          "alcance": 654
+        },
+        "B | Masculino": {
+          "investido": 21.82,
+          "conversas": 1,
+          "alcance": 1518
+        },
+        "A | Vestidos": {
+          "investido": 9.53,
           "conversas": 0,
-          "alcance": 0
+          "alcance": 675
         }
       },
       "vendas": null,
@@ -177,30 +177,30 @@
       "cliques": 27,
       "engajamentos": 30,
       "campanhas": {
-        "A | Vestidos": {
-          "investido": 9.96,
-          "conversas": 2,
-          "alcance": 760
-        },
-        "B | Masculino": {
-          "investido": 20.62,
-          "conversas": 1,
-          "alcance": 1569
-        },
-        "C | Família e Confiança": {
-          "investido": 7.54,
-          "conversas": 1,
-          "alcance": 451
+        "E | Black Ofertas com preço": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
         },
         "D | Esquenta Black": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
         },
-        "E | Black Ofertas com preço": {
-          "investido": 0.0,
-          "conversas": 0,
-          "alcance": 0
+        "C | Família e Confiança": {
+          "investido": 7.54,
+          "conversas": 1,
+          "alcance": 451
+        },
+        "B | Masculino": {
+          "investido": 20.62,
+          "conversas": 1,
+          "alcance": 1569
+        },
+        "A | Vestidos": {
+          "investido": 9.96,
+          "conversas": 2,
+          "alcance": 760
         }
       },
       "vendas": null,
@@ -215,30 +215,30 @@
       "cliques": 17,
       "engajamentos": 24,
       "campanhas": {
-        "A | Vestidos": {
-          "investido": 6.08,
+        "E | Black Ofertas com preço": {
+          "investido": 0.0,
           "conversas": 0,
-          "alcance": 408
-        },
-        "B | Masculino": {
-          "investido": 12.42,
-          "conversas": 1,
-          "alcance": 1147
-        },
-        "C | Família e Confiança": {
-          "investido": 4.37,
-          "conversas": 0,
-          "alcance": 428
+          "alcance": 0
         },
         "D | Esquenta Black": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
         },
-        "E | Black Ofertas com preço": {
-          "investido": 0.0,
+        "C | Família e Confiança": {
+          "investido": 4.37,
           "conversas": 0,
-          "alcance": 0
+          "alcance": 428
+        },
+        "B | Masculino": {
+          "investido": 12.42,
+          "conversas": 1,
+          "alcance": 1147
+        },
+        "A | Vestidos": {
+          "investido": 6.08,
+          "conversas": 0,
+          "alcance": 408
         }
       },
       "vendas": null,
@@ -253,30 +253,30 @@
       "cliques": 31,
       "engajamentos": 39,
       "campanhas": {
-        "A | Vestidos": {
-          "investido": 9.07,
+        "E | Black Ofertas com preço": {
+          "investido": 0.0,
           "conversas": 0,
-          "alcance": 798
-        },
-        "B | Masculino": {
-          "investido": 27.17,
-          "conversas": 2,
-          "alcance": 2113
-        },
-        "C | Família e Confiança": {
-          "investido": 10.84,
-          "conversas": 2,
-          "alcance": 539
+          "alcance": 0
         },
         "D | Esquenta Black": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
         },
-        "E | Black Ofertas com preço": {
-          "investido": 0.0,
+        "C | Família e Confiança": {
+          "investido": 10.84,
+          "conversas": 2,
+          "alcance": 539
+        },
+        "B | Masculino": {
+          "investido": 27.17,
+          "conversas": 2,
+          "alcance": 2113
+        },
+        "A | Vestidos": {
+          "investido": 9.07,
           "conversas": 0,
-          "alcance": 0
+          "alcance": 798
         }
       },
       "vendas": null,
@@ -291,30 +291,30 @@
       "cliques": 23,
       "engajamentos": 27,
       "campanhas": {
-        "A | Vestidos": {
-          "investido": 7.76,
+        "E | Black Ofertas com preço": {
+          "investido": 0.0,
           "conversas": 0,
-          "alcance": 560
-        },
-        "B | Masculino": {
-          "investido": 18.62,
-          "conversas": 2,
-          "alcance": 1370
-        },
-        "C | Família e Confiança": {
-          "investido": 8.04,
-          "conversas": 1,
-          "alcance": 547
+          "alcance": 0
         },
         "D | Esquenta Black": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
         },
-        "E | Black Ofertas com preço": {
-          "investido": 0.0,
+        "C | Família e Confiança": {
+          "investido": 8.04,
+          "conversas": 1,
+          "alcance": 547
+        },
+        "B | Masculino": {
+          "investido": 18.62,
+          "conversas": 2,
+          "alcance": 1370
+        },
+        "A | Vestidos": {
+          "investido": 7.76,
           "conversas": 0,
-          "alcance": 0
+          "alcance": 560
         }
       },
       "vendas": null,
@@ -329,30 +329,30 @@
       "cliques": 17,
       "engajamentos": 19,
       "campanhas": {
-        "A | Vestidos": {
-          "investido": 5.15,
+        "E | Black Ofertas com preço": {
+          "investido": 0.0,
           "conversas": 0,
-          "alcance": 469
-        },
-        "B | Masculino": {
-          "investido": 14.24,
-          "conversas": 2,
-          "alcance": 1048
-        },
-        "C | Família e Confiança": {
-          "investido": 7.11,
-          "conversas": 0,
-          "alcance": 561
+          "alcance": 0
         },
         "D | Esquenta Black": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
         },
-        "E | Black Ofertas com preço": {
-          "investido": 0.0,
+        "C | Família e Confiança": {
+          "investido": 7.11,
           "conversas": 0,
-          "alcance": 0
+          "alcance": 561
+        },
+        "B | Masculino": {
+          "investido": 14.24,
+          "conversas": 2,
+          "alcance": 1048
+        },
+        "A | Vestidos": {
+          "investido": 5.15,
+          "conversas": 0,
+          "alcance": 469
         }
       },
       "vendas": null,
@@ -367,30 +367,30 @@
       "cliques": 13,
       "engajamentos": 16,
       "campanhas": {
-        "A | Vestidos": {
-          "investido": 4.71,
+        "E | Black Ofertas com preço": {
+          "investido": 0.0,
           "conversas": 0,
-          "alcance": 500
-        },
-        "B | Masculino": {
-          "investido": 10.04,
-          "conversas": 1,
-          "alcance": 1098
-        },
-        "C | Família e Confiança": {
-          "investido": 7.26,
-          "conversas": 2,
-          "alcance": 657
+          "alcance": 0
         },
         "D | Esquenta Black": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
         },
-        "E | Black Ofertas com preço": {
-          "investido": 0.0,
+        "C | Família e Confiança": {
+          "investido": 7.26,
+          "conversas": 2,
+          "alcance": 657
+        },
+        "B | Masculino": {
+          "investido": 10.04,
+          "conversas": 1,
+          "alcance": 1098
+        },
+        "A | Vestidos": {
+          "investido": 4.71,
           "conversas": 0,
-          "alcance": 0
+          "alcance": 500
         }
       },
       "vendas": null,
@@ -405,30 +405,30 @@
       "cliques": 10,
       "engajamentos": 11,
       "campanhas": {
-        "A | Vestidos": {
-          "investido": 2.45,
+        "E | Black Ofertas com preço": {
+          "investido": 0.0,
           "conversas": 0,
-          "alcance": 246
-        },
-        "B | Masculino": {
-          "investido": 10.94,
-          "conversas": 2,
-          "alcance": 971
-        },
-        "C | Família e Confiança": {
-          "investido": 5.2,
-          "conversas": 0,
-          "alcance": 434
+          "alcance": 0
         },
         "D | Esquenta Black": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
         },
-        "E | Black Ofertas com preço": {
-          "investido": 0.0,
+        "C | Família e Confiança": {
+          "investido": 5.2,
           "conversas": 0,
-          "alcance": 0
+          "alcance": 434
+        },
+        "B | Masculino": {
+          "investido": 10.94,
+          "conversas": 2,
+          "alcance": 971
+        },
+        "A | Vestidos": {
+          "investido": 2.45,
+          "conversas": 0,
+          "alcance": 246
         }
       },
       "vendas": null,
@@ -443,30 +443,30 @@
       "cliques": 20,
       "engajamentos": 21,
       "campanhas": {
-        "A | Vestidos": {
-          "investido": 3.98,
+        "E | Black Ofertas com preço": {
+          "investido": 0.0,
           "conversas": 0,
-          "alcance": 492
-        },
-        "B | Masculino": {
-          "investido": 19.53,
-          "conversas": 1,
-          "alcance": 1735
-        },
-        "C | Família e Confiança": {
-          "investido": 5.78,
-          "conversas": 0,
-          "alcance": 446
+          "alcance": 0
         },
         "D | Esquenta Black": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
         },
-        "E | Black Ofertas com preço": {
-          "investido": 0.0,
+        "C | Família e Confiança": {
+          "investido": 5.78,
           "conversas": 0,
-          "alcance": 0
+          "alcance": 446
+        },
+        "B | Masculino": {
+          "investido": 19.53,
+          "conversas": 1,
+          "alcance": 1735
+        },
+        "A | Vestidos": {
+          "investido": 3.98,
+          "conversas": 0,
+          "alcance": 492
         }
       },
       "vendas": null,
@@ -481,30 +481,30 @@
       "cliques": 21,
       "engajamentos": 27,
       "campanhas": {
-        "A | Vestidos": {
-          "investido": 3.99,
+        "E | Black Ofertas com preço": {
+          "investido": 0.0,
           "conversas": 0,
-          "alcance": 392
-        },
-        "B | Masculino": {
-          "investido": 20.04,
-          "conversas": 5,
-          "alcance": 1366
-        },
-        "C | Família e Confiança": {
-          "investido": 7.94,
-          "conversas": 2,
-          "alcance": 426
+          "alcance": 0
         },
         "D | Esquenta Black": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
         },
-        "E | Black Ofertas com preço": {
-          "investido": 0.0,
+        "C | Família e Confiança": {
+          "investido": 7.94,
+          "conversas": 2,
+          "alcance": 426
+        },
+        "B | Masculino": {
+          "investido": 20.04,
+          "conversas": 5,
+          "alcance": 1366
+        },
+        "A | Vestidos": {
+          "investido": 3.99,
           "conversas": 0,
-          "alcance": 0
+          "alcance": 392
         }
       },
       "vendas": null,
@@ -519,30 +519,30 @@
       "cliques": 26,
       "engajamentos": 30,
       "campanhas": {
-        "A | Vestidos": {
-          "investido": 5.95,
-          "conversas": 1,
-          "alcance": 457
-        },
-        "B | Masculino": {
-          "investido": 26.83,
-          "conversas": 1,
-          "alcance": 1728
-        },
-        "C | Família e Confiança": {
-          "investido": 11.05,
-          "conversas": 3,
-          "alcance": 762
+        "E | Black Ofertas com preço": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
         },
         "D | Esquenta Black": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
         },
-        "E | Black Ofertas com preço": {
-          "investido": 0.0,
-          "conversas": 0,
-          "alcance": 0
+        "C | Família e Confiança": {
+          "investido": 11.05,
+          "conversas": 3,
+          "alcance": 762
+        },
+        "B | Masculino": {
+          "investido": 26.83,
+          "conversas": 1,
+          "alcance": 1728
+        },
+        "A | Vestidos": {
+          "investido": 5.95,
+          "conversas": 1,
+          "alcance": 457
         }
       },
       "vendas": null,
@@ -557,30 +557,30 @@
       "cliques": 14,
       "engajamentos": 17,
       "campanhas": {
-        "A | Vestidos": {
-          "investido": 6.72,
+        "E | Black Ofertas com preço": {
+          "investido": 0.0,
           "conversas": 0,
-          "alcance": 456
-        },
-        "B | Masculino": {
-          "investido": 21.68,
-          "conversas": 5,
-          "alcance": 1309
-        },
-        "C | Família e Confiança": {
-          "investido": 2.35,
-          "conversas": 0,
-          "alcance": 194
+          "alcance": 0
         },
         "D | Esquenta Black": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
         },
-        "E | Black Ofertas com preço": {
-          "investido": 0.0,
+        "C | Família e Confiança": {
+          "investido": 2.35,
           "conversas": 0,
-          "alcance": 0
+          "alcance": 194
+        },
+        "B | Masculino": {
+          "investido": 21.68,
+          "conversas": 5,
+          "alcance": 1309
+        },
+        "A | Vestidos": {
+          "investido": 6.72,
+          "conversas": 0,
+          "alcance": 456
         }
       },
       "vendas": null,
@@ -595,30 +595,30 @@
       "cliques": 17,
       "engajamentos": 18,
       "campanhas": {
-        "A | Vestidos": {
-          "investido": 3.93,
+        "E | Black Ofertas com preço": {
+          "investido": 0.0,
           "conversas": 0,
-          "alcance": 317
-        },
-        "B | Masculino": {
-          "investido": 14.33,
-          "conversas": 0,
-          "alcance": 896
-        },
-        "C | Família e Confiança": {
-          "investido": 4.63,
-          "conversas": 0,
-          "alcance": 299
+          "alcance": 0
         },
         "D | Esquenta Black": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
         },
-        "E | Black Ofertas com preço": {
-          "investido": 0.0,
+        "C | Família e Confiança": {
+          "investido": 4.63,
           "conversas": 0,
-          "alcance": 0
+          "alcance": 299
+        },
+        "B | Masculino": {
+          "investido": 14.33,
+          "conversas": 0,
+          "alcance": 896
+        },
+        "A | Vestidos": {
+          "investido": 3.93,
+          "conversas": 0,
+          "alcance": 317
         }
       },
       "vendas": null,
@@ -633,30 +633,30 @@
       "cliques": 21,
       "engajamentos": 26,
       "campanhas": {
-        "A | Vestidos": {
-          "investido": 3.55,
+        "E | Black Ofertas com preço": {
+          "investido": 0.0,
           "conversas": 0,
-          "alcance": 333
-        },
-        "B | Masculino": {
-          "investido": 15.4,
-          "conversas": 2,
-          "alcance": 1171
-        },
-        "C | Família e Confiança": {
-          "investido": 8.78,
-          "conversas": 2,
-          "alcance": 587
+          "alcance": 0
         },
         "D | Esquenta Black": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
         },
-        "E | Black Ofertas com preço": {
-          "investido": 0.0,
+        "C | Família e Confiança": {
+          "investido": 8.78,
+          "conversas": 2,
+          "alcance": 587
+        },
+        "B | Masculino": {
+          "investido": 15.4,
+          "conversas": 2,
+          "alcance": 1171
+        },
+        "A | Vestidos": {
+          "investido": 3.55,
           "conversas": 0,
-          "alcance": 0
+          "alcance": 333
         }
       },
       "vendas": null,
@@ -671,30 +671,30 @@
       "cliques": 13,
       "engajamentos": 15,
       "campanhas": {
-        "A | Vestidos": {
-          "investido": 4.44,
+        "E | Black Ofertas com preço": {
+          "investido": 0.0,
           "conversas": 0,
-          "alcance": 428
-        },
-        "B | Masculino": {
-          "investido": 13.78,
-          "conversas": 4,
-          "alcance": 1464
-        },
-        "C | Família e Confiança": {
-          "investido": 5.26,
-          "conversas": 1,
-          "alcance": 642
+          "alcance": 0
         },
         "D | Esquenta Black": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
         },
-        "E | Black Ofertas com preço": {
-          "investido": 0.0,
+        "C | Família e Confiança": {
+          "investido": 5.26,
+          "conversas": 1,
+          "alcance": 642
+        },
+        "B | Masculino": {
+          "investido": 13.78,
+          "conversas": 4,
+          "alcance": 1464
+        },
+        "A | Vestidos": {
+          "investido": 4.44,
           "conversas": 0,
-          "alcance": 0
+          "alcance": 428
         }
       },
       "vendas": null,
@@ -709,30 +709,30 @@
       "cliques": 27,
       "engajamentos": 27,
       "campanhas": {
-        "A | Vestidos": {
-          "investido": 4.14,
+        "E | Black Ofertas com preço": {
+          "investido": 0.0,
           "conversas": 0,
-          "alcance": 538
-        },
-        "B | Masculino": {
-          "investido": 17.43,
-          "conversas": 5,
-          "alcance": 1984
-        },
-        "C | Família e Confiança": {
-          "investido": 4.62,
-          "conversas": 4,
-          "alcance": 605
+          "alcance": 0
         },
         "D | Esquenta Black": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
         },
-        "E | Black Ofertas com preço": {
-          "investido": 0.0,
+        "C | Família e Confiança": {
+          "investido": 4.62,
+          "conversas": 4,
+          "alcance": 605
+        },
+        "B | Masculino": {
+          "investido": 17.43,
+          "conversas": 5,
+          "alcance": 1984
+        },
+        "A | Vestidos": {
+          "investido": 4.14,
           "conversas": 0,
-          "alcance": 0
+          "alcance": 538
         }
       },
       "vendas": null,
@@ -747,30 +747,30 @@
       "cliques": 19,
       "engajamentos": 22,
       "campanhas": {
-        "A | Vestidos": {
-          "investido": 2.73,
-          "conversas": 1,
-          "alcance": 375
-        },
-        "B | Masculino": {
-          "investido": 15.82,
-          "conversas": 2,
-          "alcance": 1823
-        },
-        "C | Família e Confiança": {
-          "investido": 8.08,
+        "E | Black Ofertas com preço": {
+          "investido": 0.0,
           "conversas": 0,
-          "alcance": 840
+          "alcance": 0
         },
         "D | Esquenta Black": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
         },
-        "E | Black Ofertas com preço": {
-          "investido": 0.0,
+        "C | Família e Confiança": {
+          "investido": 8.08,
           "conversas": 0,
-          "alcance": 0
+          "alcance": 840
+        },
+        "B | Masculino": {
+          "investido": 15.82,
+          "conversas": 2,
+          "alcance": 1823
+        },
+        "A | Vestidos": {
+          "investido": 2.73,
+          "conversas": 1,
+          "alcance": 375
         }
       },
       "vendas": null,
@@ -785,30 +785,30 @@
       "cliques": 15,
       "engajamentos": 17,
       "campanhas": {
-        "A | Vestidos": {
-          "investido": 7.51,
-          "conversas": 1,
-          "alcance": 529
-        },
-        "B | Masculino": {
-          "investido": 34.2,
-          "conversas": 6,
-          "alcance": 2309
-        },
-        "C | Família e Confiança": {
-          "investido": 7.0,
+        "E | Black Ofertas com preço": {
+          "investido": 0.0,
           "conversas": 0,
-          "alcance": 513
+          "alcance": 0
         },
         "D | Esquenta Black": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
         },
-        "E | Black Ofertas com preço": {
-          "investido": 0.0,
+        "C | Família e Confiança": {
+          "investido": 7.0,
           "conversas": 0,
-          "alcance": 0
+          "alcance": 513
+        },
+        "B | Masculino": {
+          "investido": 34.2,
+          "conversas": 6,
+          "alcance": 2309
+        },
+        "A | Vestidos": {
+          "investido": 7.51,
+          "conversas": 1,
+          "alcance": 529
         }
       },
       "vendas": null,
@@ -823,30 +823,30 @@
       "cliques": 23,
       "engajamentos": 26,
       "campanhas": {
-        "A | Vestidos": {
-          "investido": 5.16,
-          "conversas": 2,
-          "alcance": 408
-        },
-        "B | Masculino": {
-          "investido": 26.77,
-          "conversas": 1,
-          "alcance": 2060
-        },
-        "C | Família e Confiança": {
-          "investido": 3.94,
+        "E | Black Ofertas com preço": {
+          "investido": 0.0,
           "conversas": 0,
-          "alcance": 312
+          "alcance": 0
         },
         "D | Esquenta Black": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
         },
-        "E | Black Ofertas com preço": {
-          "investido": 0.0,
+        "C | Família e Confiança": {
+          "investido": 3.94,
           "conversas": 0,
-          "alcance": 0
+          "alcance": 312
+        },
+        "B | Masculino": {
+          "investido": 26.77,
+          "conversas": 1,
+          "alcance": 2060
+        },
+        "A | Vestidos": {
+          "investido": 5.16,
+          "conversas": 2,
+          "alcance": 408
         }
       },
       "vendas": null,
@@ -861,30 +861,30 @@
       "cliques": 11,
       "engajamentos": 11,
       "campanhas": {
-        "A | Vestidos": {
-          "investido": 1.57,
-          "conversas": 1,
-          "alcance": 163
-        },
-        "B | Masculino": {
-          "investido": 10.57,
-          "conversas": 2,
-          "alcance": 1093
-        },
-        "C | Família e Confiança": {
-          "investido": 0.94,
-          "conversas": 1,
-          "alcance": 105
+        "E | Black Ofertas com preço": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
         },
         "D | Esquenta Black": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
         },
-        "E | Black Ofertas com preço": {
-          "investido": 0.0,
-          "conversas": 0,
-          "alcance": 0
+        "C | Família e Confiança": {
+          "investido": 0.94,
+          "conversas": 1,
+          "alcance": 105
+        },
+        "B | Masculino": {
+          "investido": 10.57,
+          "conversas": 2,
+          "alcance": 1093
+        },
+        "A | Vestidos": {
+          "investido": 1.57,
+          "conversas": 1,
+          "alcance": 163
         }
       },
       "vendas": null,
@@ -899,17 +899,7 @@
       "cliques": 0,
       "engajamentos": 0,
       "campanhas": {
-        "A | Vestidos": {
-          "investido": 0.0,
-          "conversas": 0,
-          "alcance": 0
-        },
-        "B | Masculino": {
-          "investido": 0.0,
-          "conversas": 0,
-          "alcance": 0
-        },
-        "C | Família e Confiança": {
+        "E | Black Ofertas com preço": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -919,7 +909,17 @@
           "conversas": 0,
           "alcance": 0
         },
-        "E | Black Ofertas com preço": {
+        "C | Família e Confiança": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "B | Masculino": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "A | Vestidos": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -937,17 +937,7 @@
       "cliques": 0,
       "engajamentos": 0,
       "campanhas": {
-        "A | Vestidos": {
-          "investido": 0.0,
-          "conversas": 0,
-          "alcance": 0
-        },
-        "B | Masculino": {
-          "investido": 0.0,
-          "conversas": 0,
-          "alcance": 0
-        },
-        "C | Família e Confiança": {
+        "E | Black Ofertas com preço": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -957,7 +947,17 @@
           "conversas": 0,
           "alcance": 0
         },
-        "E | Black Ofertas com preço": {
+        "C | Família e Confiança": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "B | Masculino": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "A | Vestidos": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -975,17 +975,7 @@
       "cliques": 0,
       "engajamentos": 0,
       "campanhas": {
-        "A | Vestidos": {
-          "investido": 0.0,
-          "conversas": 0,
-          "alcance": 0
-        },
-        "B | Masculino": {
-          "investido": 0.0,
-          "conversas": 0,
-          "alcance": 0
-        },
-        "C | Família e Confiança": {
+        "E | Black Ofertas com preço": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -995,7 +985,17 @@
           "conversas": 0,
           "alcance": 0
         },
-        "E | Black Ofertas com preço": {
+        "C | Família e Confiança": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "B | Masculino": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "A | Vestidos": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -1013,17 +1013,7 @@
       "cliques": 0,
       "engajamentos": 0,
       "campanhas": {
-        "A | Vestidos": {
-          "investido": 0.0,
-          "conversas": 1,
-          "alcance": 0
-        },
-        "B | Masculino": {
-          "investido": 0.0,
-          "conversas": 0,
-          "alcance": 0
-        },
-        "C | Família e Confiança": {
+        "E | Black Ofertas com preço": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -1033,9 +1023,19 @@
           "conversas": 0,
           "alcance": 0
         },
-        "E | Black Ofertas com preço": {
+        "C | Família e Confiança": {
           "investido": 0.0,
           "conversas": 0,
+          "alcance": 0
+        },
+        "B | Masculino": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "A | Vestidos": {
+          "investido": 0.0,
+          "conversas": 1,
           "alcance": 0
         }
       },
@@ -1051,17 +1051,7 @@
       "cliques": 0,
       "engajamentos": 0,
       "campanhas": {
-        "A | Vestidos": {
-          "investido": 0.0,
-          "conversas": 0,
-          "alcance": 0
-        },
-        "B | Masculino": {
-          "investido": 0.0,
-          "conversas": 0,
-          "alcance": 0
-        },
-        "C | Família e Confiança": {
+        "E | Black Ofertas com preço": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -1071,7 +1061,17 @@
           "conversas": 0,
           "alcance": 0
         },
-        "E | Black Ofertas com preço": {
+        "C | Família e Confiança": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "B | Masculino": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "A | Vestidos": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -1089,30 +1089,30 @@
       "cliques": 5,
       "engajamentos": 7,
       "campanhas": {
-        "A | Vestidos": {
-          "investido": 3.91,
+        "E | Black Ofertas com preço": {
+          "investido": 0.0,
           "conversas": 0,
-          "alcance": 446
-        },
-        "B | Masculino": {
-          "investido": 2.84,
-          "conversas": 1,
-          "alcance": 390
-        },
-        "C | Família e Confiança": {
-          "investido": 4.64,
-          "conversas": 0,
-          "alcance": 559
+          "alcance": 0
         },
         "D | Esquenta Black": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
         },
-        "E | Black Ofertas com preço": {
-          "investido": 0.0,
+        "C | Família e Confiança": {
+          "investido": 4.64,
           "conversas": 0,
-          "alcance": 0
+          "alcance": 559
+        },
+        "B | Masculino": {
+          "investido": 2.84,
+          "conversas": 1,
+          "alcance": 390
+        },
+        "A | Vestidos": {
+          "investido": 3.91,
+          "conversas": 0,
+          "alcance": 446
         }
       },
       "vendas": null,
@@ -1127,30 +1127,30 @@
       "cliques": 28,
       "engajamentos": 33,
       "campanhas": {
-        "A | Vestidos": {
-          "investido": 9.55,
+        "E | Black Ofertas com preço": {
+          "investido": 0.0,
           "conversas": 0,
-          "alcance": 702
-        },
-        "B | Masculino": {
-          "investido": 21.55,
-          "conversas": 3,
-          "alcance": 1652
-        },
-        "C | Família e Confiança": {
-          "investido": 21.33,
-          "conversas": 0,
-          "alcance": 1432
+          "alcance": 0
         },
         "D | Esquenta Black": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
         },
-        "E | Black Ofertas com preço": {
-          "investido": 0.0,
+        "C | Família e Confiança": {
+          "investido": 21.33,
           "conversas": 0,
-          "alcance": 0
+          "alcance": 1432
+        },
+        "B | Masculino": {
+          "investido": 21.55,
+          "conversas": 3,
+          "alcance": 1652
+        },
+        "A | Vestidos": {
+          "investido": 9.55,
+          "conversas": 0,
+          "alcance": 702
         }
       },
       "vendas": null,
@@ -1165,30 +1165,30 @@
       "cliques": 41,
       "engajamentos": 53,
       "campanhas": {
-        "A | Vestidos": {
-          "investido": 5.11,
-          "conversas": 0,
-          "alcance": 537
-        },
-        "B | Masculino": {
-          "investido": 19.22,
-          "conversas": 4,
-          "alcance": 1661
-        },
-        "C | Família e Confiança": {
-          "investido": 14.34,
+        "E | Black Ofertas com preço": {
+          "investido": 6.89,
           "conversas": 1,
-          "alcance": 972
+          "alcance": 693
         },
         "D | Esquenta Black": {
           "investido": 6.65,
           "conversas": 0,
           "alcance": 683
         },
-        "E | Black Ofertas com preço": {
-          "investido": 6.89,
+        "C | Família e Confiança": {
+          "investido": 14.34,
           "conversas": 1,
-          "alcance": 693
+          "alcance": 972
+        },
+        "B | Masculino": {
+          "investido": 19.22,
+          "conversas": 4,
+          "alcance": 1661
+        },
+        "A | Vestidos": {
+          "investido": 5.11,
+          "conversas": 0,
+          "alcance": 537
         }
       },
       "vendas": null,
@@ -1203,7 +1203,17 @@
       "cliques": 35,
       "engajamentos": 42,
       "campanhas": {
-        "A | Vestidos": {
+        "E | Black Ofertas com preço": {
+          "investido": 27.45,
+          "conversas": 3,
+          "alcance": 1753
+        },
+        "D | Esquenta Black": {
+          "investido": 21.04,
+          "conversas": 2,
+          "alcance": 1386
+        },
+        "C | Família e Confiança": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -1213,20 +1223,10 @@
           "conversas": 0,
           "alcance": 0
         },
-        "C | Família e Confiança": {
+        "A | Vestidos": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
-        },
-        "D | Esquenta Black": {
-          "investido": 21.04,
-          "conversas": 2,
-          "alcance": 1386
-        },
-        "E | Black Ofertas com preço": {
-          "investido": 27.45,
-          "conversas": 3,
-          "alcance": 1753
         }
       },
       "vendas": null,
@@ -1241,7 +1241,17 @@
       "cliques": 20,
       "engajamentos": 24,
       "campanhas": {
-        "A | Vestidos": {
+        "E | Black Ofertas com preço": {
+          "investido": 16.34,
+          "conversas": 1,
+          "alcance": 1400
+        },
+        "D | Esquenta Black": {
+          "investido": 11.11,
+          "conversas": 0,
+          "alcance": 915
+        },
+        "C | Família e Confiança": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -1251,20 +1261,10 @@
           "conversas": 0,
           "alcance": 0
         },
-        "C | Família e Confiança": {
+        "A | Vestidos": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
-        },
-        "D | Esquenta Black": {
-          "investido": 11.11,
-          "conversas": 0,
-          "alcance": 915
-        },
-        "E | Black Ofertas com preço": {
-          "investido": 16.34,
-          "conversas": 1,
-          "alcance": 1400
         }
       },
       "vendas": null,
@@ -1279,7 +1279,17 @@
       "cliques": 21,
       "engajamentos": 25,
       "campanhas": {
-        "A | Vestidos": {
+        "E | Black Ofertas com preço": {
+          "investido": 14.65,
+          "conversas": 0,
+          "alcance": 1112
+        },
+        "D | Esquenta Black": {
+          "investido": 27.63,
+          "conversas": 1,
+          "alcance": 1320
+        },
+        "C | Família e Confiança": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -1289,20 +1299,10 @@
           "conversas": 0,
           "alcance": 0
         },
-        "C | Família e Confiança": {
+        "A | Vestidos": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
-        },
-        "D | Esquenta Black": {
-          "investido": 27.63,
-          "conversas": 1,
-          "alcance": 1320
-        },
-        "E | Black Ofertas com preço": {
-          "investido": 14.65,
-          "conversas": 0,
-          "alcance": 1112
         }
       },
       "vendas": null,
@@ -1317,7 +1317,17 @@
       "cliques": 29,
       "engajamentos": 33,
       "campanhas": {
-        "A | Vestidos": {
+        "E | Black Ofertas com preço": {
+          "investido": 16.83,
+          "conversas": 2,
+          "alcance": 1083
+        },
+        "D | Esquenta Black": {
+          "investido": 24.3,
+          "conversas": 3,
+          "alcance": 1366
+        },
+        "C | Família e Confiança": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -1327,20 +1337,10 @@
           "conversas": 0,
           "alcance": 0
         },
-        "C | Família e Confiança": {
+        "A | Vestidos": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
-        },
-        "D | Esquenta Black": {
-          "investido": 24.3,
-          "conversas": 3,
-          "alcance": 1366
-        },
-        "E | Black Ofertas com preço": {
-          "investido": 16.83,
-          "conversas": 2,
-          "alcance": 1083
         }
       },
       "vendas": null,
@@ -1355,7 +1355,17 @@
       "cliques": 38,
       "engajamentos": 39,
       "campanhas": {
-        "A | Vestidos": {
+        "E | Black Ofertas com preço": {
+          "investido": 5.91,
+          "conversas": 0,
+          "alcance": 378
+        },
+        "D | Esquenta Black": {
+          "investido": 28.1,
+          "conversas": 2,
+          "alcance": 1227
+        },
+        "C | Família e Confiança": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -1365,20 +1375,10 @@
           "conversas": 0,
           "alcance": 0
         },
-        "C | Família e Confiança": {
+        "A | Vestidos": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
-        },
-        "D | Esquenta Black": {
-          "investido": 28.1,
-          "conversas": 2,
-          "alcance": 1227
-        },
-        "E | Black Ofertas com preço": {
-          "investido": 5.91,
-          "conversas": 0,
-          "alcance": 378
         }
       },
       "vendas": null,
@@ -1393,7 +1393,17 @@
       "cliques": 19,
       "engajamentos": 22,
       "campanhas": {
-        "A | Vestidos": {
+        "E | Black Ofertas com preço": {
+          "investido": 5.29,
+          "conversas": 3,
+          "alcance": 316
+        },
+        "D | Esquenta Black": {
+          "investido": 15.38,
+          "conversas": 0,
+          "alcance": 963
+        },
+        "C | Família e Confiança": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -1403,20 +1413,10 @@
           "conversas": 0,
           "alcance": 0
         },
-        "C | Família e Confiança": {
+        "A | Vestidos": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
-        },
-        "D | Esquenta Black": {
-          "investido": 15.38,
-          "conversas": 0,
-          "alcance": 963
-        },
-        "E | Black Ofertas com preço": {
-          "investido": 5.29,
-          "conversas": 3,
-          "alcance": 316
         }
       },
       "vendas": null,
@@ -1431,7 +1431,17 @@
       "cliques": 19,
       "engajamentos": 24,
       "campanhas": {
-        "A | Vestidos": {
+        "E | Black Ofertas com preço": {
+          "investido": 4.63,
+          "conversas": 1,
+          "alcance": 385
+        },
+        "D | Esquenta Black": {
+          "investido": 16.03,
+          "conversas": 1,
+          "alcance": 829
+        },
+        "C | Família e Confiança": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -1441,20 +1451,10 @@
           "conversas": 0,
           "alcance": 0
         },
-        "C | Família e Confiança": {
+        "A | Vestidos": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
-        },
-        "D | Esquenta Black": {
-          "investido": 16.03,
-          "conversas": 1,
-          "alcance": 829
-        },
-        "E | Black Ofertas com preço": {
-          "investido": 4.63,
-          "conversas": 1,
-          "alcance": 385
         }
       },
       "vendas": null,
@@ -1469,7 +1469,17 @@
       "cliques": 22,
       "engajamentos": 22,
       "campanhas": {
-        "A | Vestidos": {
+        "E | Black Ofertas com preço": {
+          "investido": 9.91,
+          "conversas": 0,
+          "alcance": 679
+        },
+        "D | Esquenta Black": {
+          "investido": 13.18,
+          "conversas": 2,
+          "alcance": 876
+        },
+        "C | Família e Confiança": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -1479,20 +1489,10 @@
           "conversas": 0,
           "alcance": 0
         },
-        "C | Família e Confiança": {
+        "A | Vestidos": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
-        },
-        "D | Esquenta Black": {
-          "investido": 13.18,
-          "conversas": 2,
-          "alcance": 876
-        },
-        "E | Black Ofertas com preço": {
-          "investido": 9.91,
-          "conversas": 0,
-          "alcance": 679
         }
       },
       "vendas": null,
@@ -1507,7 +1507,17 @@
       "cliques": 36,
       "engajamentos": 44,
       "campanhas": {
-        "A | Vestidos": {
+        "E | Black Ofertas com preço": {
+          "investido": 9.47,
+          "conversas": 1,
+          "alcance": 679
+        },
+        "D | Esquenta Black": {
+          "investido": 25.34,
+          "conversas": 1,
+          "alcance": 1337
+        },
+        "C | Família e Confiança": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -1517,20 +1527,10 @@
           "conversas": 0,
           "alcance": 0
         },
-        "C | Família e Confiança": {
+        "A | Vestidos": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
-        },
-        "D | Esquenta Black": {
-          "investido": 25.34,
-          "conversas": 1,
-          "alcance": 1337
-        },
-        "E | Black Ofertas com preço": {
-          "investido": 9.47,
-          "conversas": 1,
-          "alcance": 679
         }
       },
       "vendas": null,
@@ -1545,7 +1545,17 @@
       "cliques": 32,
       "engajamentos": 32,
       "campanhas": {
-        "A | Vestidos": {
+        "E | Black Ofertas com preço": {
+          "investido": 8.75,
+          "conversas": 0,
+          "alcance": 504
+        },
+        "D | Esquenta Black": {
+          "investido": 22.7,
+          "conversas": 0,
+          "alcance": 1083
+        },
+        "C | Família e Confiança": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -1555,20 +1565,10 @@
           "conversas": 0,
           "alcance": 0
         },
-        "C | Família e Confiança": {
+        "A | Vestidos": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
-        },
-        "D | Esquenta Black": {
-          "investido": 22.7,
-          "conversas": 0,
-          "alcance": 1083
-        },
-        "E | Black Ofertas com preço": {
-          "investido": 8.75,
-          "conversas": 0,
-          "alcance": 504
         }
       },
       "vendas": null,
@@ -1583,7 +1583,17 @@
       "cliques": 7,
       "engajamentos": 8,
       "campanhas": {
-        "A | Vestidos": {
+        "E | Black Ofertas com preço": {
+          "investido": 2.22,
+          "conversas": 0,
+          "alcance": 255
+        },
+        "D | Esquenta Black": {
+          "investido": 5.6,
+          "conversas": 1,
+          "alcance": 465
+        },
+        "C | Família e Confiança": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -1593,20 +1603,10 @@
           "conversas": 0,
           "alcance": 0
         },
-        "C | Família e Confiança": {
+        "A | Vestidos": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
-        },
-        "D | Esquenta Black": {
-          "investido": 5.6,
-          "conversas": 1,
-          "alcance": 465
-        },
-        "E | Black Ofertas com preço": {
-          "investido": 2.22,
-          "conversas": 0,
-          "alcance": 255
         }
       },
       "vendas": null,
@@ -1621,7 +1621,17 @@
       "cliques": 19,
       "engajamentos": 24,
       "campanhas": {
-        "A | Vestidos": {
+        "E | Black Ofertas com preço": {
+          "investido": 17.01,
+          "conversas": 1,
+          "alcance": 932
+        },
+        "D | Esquenta Black": {
+          "investido": 25.13,
+          "conversas": 0,
+          "alcance": 1464
+        },
+        "C | Família e Confiança": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -1631,20 +1641,10 @@
           "conversas": 0,
           "alcance": 0
         },
-        "C | Família e Confiança": {
+        "A | Vestidos": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
-        },
-        "D | Esquenta Black": {
-          "investido": 25.13,
-          "conversas": 0,
-          "alcance": 1464
-        },
-        "E | Black Ofertas com preço": {
-          "investido": 17.01,
-          "conversas": 1,
-          "alcance": 932
         }
       },
       "vendas": null,
@@ -1659,7 +1659,17 @@
       "cliques": 27,
       "engajamentos": 34,
       "campanhas": {
-        "A | Vestidos": {
+        "E | Black Ofertas com preço": {
+          "investido": 9.98,
+          "conversas": 0,
+          "alcance": 685
+        },
+        "D | Esquenta Black": {
+          "investido": 24.18,
+          "conversas": 0,
+          "alcance": 1220
+        },
+        "C | Família e Confiança": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -1669,20 +1679,10 @@
           "conversas": 0,
           "alcance": 0
         },
-        "C | Família e Confiança": {
+        "A | Vestidos": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
-        },
-        "D | Esquenta Black": {
-          "investido": 24.18,
-          "conversas": 0,
-          "alcance": 1220
-        },
-        "E | Black Ofertas com preço": {
-          "investido": 9.98,
-          "conversas": 0,
-          "alcance": 685
         }
       },
       "vendas": null,
@@ -1697,7 +1697,17 @@
       "cliques": 18,
       "engajamentos": 18,
       "campanhas": {
-        "A | Vestidos": {
+        "E | Black Ofertas com preço": {
+          "investido": 9.68,
+          "conversas": 0,
+          "alcance": 654
+        },
+        "D | Esquenta Black": {
+          "investido": 15.77,
+          "conversas": 3,
+          "alcance": 1086
+        },
+        "C | Família e Confiança": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -1707,20 +1717,10 @@
           "conversas": 0,
           "alcance": 0
         },
-        "C | Família e Confiança": {
+        "A | Vestidos": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
-        },
-        "D | Esquenta Black": {
-          "investido": 15.77,
-          "conversas": 3,
-          "alcance": 1086
-        },
-        "E | Black Ofertas com preço": {
-          "investido": 9.68,
-          "conversas": 0,
-          "alcance": 654
         }
       },
       "vendas": null,
@@ -1735,7 +1735,17 @@
       "cliques": 24,
       "engajamentos": 27,
       "campanhas": {
-        "A | Vestidos": {
+        "E | Black Ofertas com preço": {
+          "investido": 9.26,
+          "conversas": 0,
+          "alcance": 675
+        },
+        "D | Esquenta Black": {
+          "investido": 24.49,
+          "conversas": 2,
+          "alcance": 1374
+        },
+        "C | Família e Confiança": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -1745,20 +1755,10 @@
           "conversas": 0,
           "alcance": 0
         },
-        "C | Família e Confiança": {
+        "A | Vestidos": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
-        },
-        "D | Esquenta Black": {
-          "investido": 24.49,
-          "conversas": 2,
-          "alcance": 1374
-        },
-        "E | Black Ofertas com preço": {
-          "investido": 9.26,
-          "conversas": 0,
-          "alcance": 675
         }
       },
       "vendas": null,
@@ -1773,7 +1773,17 @@
       "cliques": 28,
       "engajamentos": 31,
       "campanhas": {
-        "A | Vestidos": {
+        "E | Black Ofertas com preço": {
+          "investido": 8.11,
+          "conversas": 0,
+          "alcance": 619
+        },
+        "D | Esquenta Black": {
+          "investido": 26.8,
+          "conversas": 1,
+          "alcance": 1619
+        },
+        "C | Família e Confiança": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -1783,20 +1793,10 @@
           "conversas": 0,
           "alcance": 0
         },
-        "C | Família e Confiança": {
+        "A | Vestidos": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
-        },
-        "D | Esquenta Black": {
-          "investido": 26.8,
-          "conversas": 1,
-          "alcance": 1619
-        },
-        "E | Black Ofertas com preço": {
-          "investido": 8.11,
-          "conversas": 0,
-          "alcance": 619
         }
       },
       "vendas": null,
@@ -1811,7 +1811,17 @@
       "cliques": 28,
       "engajamentos": 31,
       "campanhas": {
-        "A | Vestidos": {
+        "E | Black Ofertas com preço": {
+          "investido": 9.34,
+          "conversas": 0,
+          "alcance": 565
+        },
+        "D | Esquenta Black": {
+          "investido": 25.01,
+          "conversas": 1,
+          "alcance": 1175
+        },
+        "C | Família e Confiança": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -1821,20 +1831,10 @@
           "conversas": 0,
           "alcance": 0
         },
-        "C | Família e Confiança": {
+        "A | Vestidos": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
-        },
-        "D | Esquenta Black": {
-          "investido": 25.01,
-          "conversas": 1,
-          "alcance": 1175
-        },
-        "E | Black Ofertas com preço": {
-          "investido": 9.34,
-          "conversas": 0,
-          "alcance": 565
         }
       },
       "vendas": null,
@@ -1849,7 +1849,17 @@
       "cliques": 22,
       "engajamentos": 26,
       "campanhas": {
-        "A | Vestidos": {
+        "E | Black Ofertas com preço": {
+          "investido": 11.68,
+          "conversas": 2,
+          "alcance": 791
+        },
+        "D | Esquenta Black": {
+          "investido": 20.66,
+          "conversas": 0,
+          "alcance": 1400
+        },
+        "C | Família e Confiança": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -1859,20 +1869,10 @@
           "conversas": 0,
           "alcance": 0
         },
-        "C | Família e Confiança": {
+        "A | Vestidos": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
-        },
-        "D | Esquenta Black": {
-          "investido": 20.66,
-          "conversas": 0,
-          "alcance": 1400
-        },
-        "E | Black Ofertas com preço": {
-          "investido": 11.68,
-          "conversas": 2,
-          "alcance": 791
         }
       },
       "vendas": null,
@@ -1887,7 +1887,17 @@
       "cliques": 22,
       "engajamentos": 23,
       "campanhas": {
-        "A | Vestidos": {
+        "E | Black Ofertas com preço": {
+          "investido": 5.83,
+          "conversas": 1,
+          "alcance": 386
+        },
+        "D | Esquenta Black": {
+          "investido": 24.7,
+          "conversas": 3,
+          "alcance": 1147
+        },
+        "C | Família e Confiança": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -1897,20 +1907,10 @@
           "conversas": 0,
           "alcance": 0
         },
-        "C | Família e Confiança": {
+        "A | Vestidos": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
-        },
-        "D | Esquenta Black": {
-          "investido": 24.7,
-          "conversas": 3,
-          "alcance": 1147
-        },
-        "E | Black Ofertas com preço": {
-          "investido": 5.83,
-          "conversas": 1,
-          "alcance": 386
         }
       },
       "vendas": null,
@@ -1925,7 +1925,17 @@
       "cliques": 6,
       "engajamentos": 6,
       "campanhas": {
-        "A | Vestidos": {
+        "E | Black Ofertas com preço": {
+          "investido": 1.61,
+          "conversas": 0,
+          "alcance": 146
+        },
+        "D | Esquenta Black": {
+          "investido": 7.29,
+          "conversas": 0,
+          "alcance": 508
+        },
+        "C | Família e Confiança": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -1935,20 +1945,10 @@
           "conversas": 0,
           "alcance": 0
         },
-        "C | Família e Confiança": {
+        "A | Vestidos": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
-        },
-        "D | Esquenta Black": {
-          "investido": 7.29,
-          "conversas": 0,
-          "alcance": 508
-        },
-        "E | Black Ofertas com preço": {
-          "investido": 1.61,
-          "conversas": 0,
-          "alcance": 146
         }
       },
       "vendas": null,
@@ -1963,12 +1963,12 @@
       "cliques": 0,
       "engajamentos": 0,
       "campanhas": {
-        "A | Vestidos": {
+        "E | Black Ofertas com preço": {
           "investido": 0.0,
-          "conversas": 0,
+          "conversas": 1,
           "alcance": 0
         },
-        "B | Masculino": {
+        "D | Esquenta Black": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -1978,14 +1978,14 @@
           "conversas": 0,
           "alcance": 0
         },
-        "D | Esquenta Black": {
+        "B | Masculino": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
         },
-        "E | Black Ofertas com preço": {
+        "A | Vestidos": {
           "investido": 0.0,
-          "conversas": 1,
+          "conversas": 0,
           "alcance": 0
         }
       },
@@ -2001,17 +2001,7 @@
       "cliques": 0,
       "engajamentos": 0,
       "campanhas": {
-        "A | Vestidos": {
-          "investido": 0.0,
-          "conversas": 0,
-          "alcance": 0
-        },
-        "B | Masculino": {
-          "investido": 0.0,
-          "conversas": 0,
-          "alcance": 0
-        },
-        "C | Família e Confiança": {
+        "E | Black Ofertas com preço": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -2021,7 +2011,17 @@
           "conversas": 0,
           "alcance": 0
         },
-        "E | Black Ofertas com preço": {
+        "C | Família e Confiança": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "B | Masculino": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "A | Vestidos": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -2039,17 +2039,7 @@
       "cliques": 0,
       "engajamentos": 0,
       "campanhas": {
-        "A | Vestidos": {
-          "investido": 0.0,
-          "conversas": 0,
-          "alcance": 0
-        },
-        "B | Masculino": {
-          "investido": 0.0,
-          "conversas": 0,
-          "alcance": 0
-        },
-        "C | Família e Confiança": {
+        "E | Black Ofertas com preço": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -2059,7 +2049,17 @@
           "conversas": 1,
           "alcance": 0
         },
-        "E | Black Ofertas com preço": {
+        "C | Família e Confiança": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "B | Masculino": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "A | Vestidos": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -2077,17 +2077,7 @@
       "cliques": 0,
       "engajamentos": 0,
       "campanhas": {
-        "A | Vestidos": {
-          "investido": 0.0,
-          "conversas": 0,
-          "alcance": 0
-        },
-        "B | Masculino": {
-          "investido": 0.0,
-          "conversas": 0,
-          "alcance": 0
-        },
-        "C | Família e Confiança": {
+        "E | Black Ofertas com preço": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -2097,7 +2087,17 @@
           "conversas": 1,
           "alcance": 0
         },
-        "E | Black Ofertas com preço": {
+        "C | Família e Confiança": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "B | Masculino": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "A | Vestidos": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -2115,17 +2115,7 @@
       "cliques": 0,
       "engajamentos": 0,
       "campanhas": {
-        "A | Vestidos": {
-          "investido": 0.0,
-          "conversas": 0,
-          "alcance": 0
-        },
-        "B | Masculino": {
-          "investido": 0.0,
-          "conversas": 0,
-          "alcance": 0
-        },
-        "C | Família e Confiança": {
+        "E | Black Ofertas com preço": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -2135,7 +2125,17 @@
           "conversas": 0,
           "alcance": 0
         },
-        "E | Black Ofertas com preço": {
+        "C | Família e Confiança": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "B | Masculino": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "A | Vestidos": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -2153,17 +2153,7 @@
       "cliques": 0,
       "engajamentos": 0,
       "campanhas": {
-        "A | Vestidos": {
-          "investido": 0.0,
-          "conversas": 0,
-          "alcance": 0
-        },
-        "B | Masculino": {
-          "investido": 0.0,
-          "conversas": 0,
-          "alcance": 0
-        },
-        "C | Família e Confiança": {
+        "E | Black Ofertas com preço": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -2173,7 +2163,17 @@
           "conversas": 0,
           "alcance": 0
         },
-        "E | Black Ofertas com preço": {
+        "C | Família e Confiança": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "B | Masculino": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "A | Vestidos": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -2191,17 +2191,7 @@
       "cliques": 0,
       "engajamentos": 0,
       "campanhas": {
-        "A | Vestidos": {
-          "investido": 0.0,
-          "conversas": 0,
-          "alcance": 0
-        },
-        "B | Masculino": {
-          "investido": 0.0,
-          "conversas": 0,
-          "alcance": 0
-        },
-        "C | Família e Confiança": {
+        "E | Black Ofertas com preço": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -2211,7 +2201,17 @@
           "conversas": 0,
           "alcance": 0
         },
-        "E | Black Ofertas com preço": {
+        "C | Família e Confiança": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "B | Masculino": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "A | Vestidos": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -2229,17 +2229,7 @@
       "cliques": 0,
       "engajamentos": 0,
       "campanhas": {
-        "A | Vestidos": {
-          "investido": 0.0,
-          "conversas": 0,
-          "alcance": 0
-        },
-        "B | Masculino": {
-          "investido": 0.0,
-          "conversas": 0,
-          "alcance": 0
-        },
-        "C | Família e Confiança": {
+        "E | Black Ofertas com preço": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -2249,7 +2239,17 @@
           "conversas": 0,
           "alcance": 0
         },
-        "E | Black Ofertas com preço": {
+        "C | Família e Confiança": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "B | Masculino": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "A | Vestidos": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -2267,17 +2267,7 @@
       "cliques": 0,
       "engajamentos": 0,
       "campanhas": {
-        "A | Vestidos": {
-          "investido": 0.0,
-          "conversas": 0,
-          "alcance": 0
-        },
-        "B | Masculino": {
-          "investido": 0.0,
-          "conversas": 0,
-          "alcance": 0
-        },
-        "C | Família e Confiança": {
+        "E | Black Ofertas com preço": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -2287,7 +2277,55 @@
           "conversas": 0,
           "alcance": 0
         },
+        "C | Família e Confiança": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "B | Masculino": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "A | Vestidos": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        }
+      },
+      "vendas": null,
+      "valor_vendido": null
+    },
+    {
+      "data": "2026-12-06",
+      "investido": 0,
+      "conversas": 0,
+      "alcance": 0,
+      "impressoes": 0,
+      "cliques": 0,
+      "engajamentos": 0,
+      "campanhas": {
         "E | Black Ofertas com preço": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "D | Esquenta Black": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "C | Família e Confiança": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "B | Masculino": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "A | Vestidos": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -2681,64 +2719,65 @@
     "2026-12-02T07:10:00-03:00",
     "2026-12-03T07:08:40-03:00",
     "2026-12-04T07:10:00-03:00",
-    "2026-12-05T07:10:00-03:00"
+    "2026-12-05T07:10:00-03:00",
+    "2026-12-06T07:10:00-03:00"
   ],
-  "leitura": "<strong>A campanha está parada desde o fim de novembro.</strong> De 07/10 até agora foram R$ 1.393,53 investidos e 128 conversas iniciadas no WhatsApp (custo médio de R$ 10,89 por conversa), mas desde 27/11 os anúncios não estão rodando e não houve nenhum gasto nem pessoa alcançada nos últimos dias. Antes da pausa, o grupo <strong>B | Masculino</strong> foi o que trouxe mais gente até agora. Próximo passo: decidir com o gestor se reativamos algum grupo para não perder o movimento do fim de ano.",
+  "leitura": "<strong>A campanha continua parada desde 27/11, mas o resultado geral até aqui foi bom.</strong> Desde 07/10 já investimos R$ 1.393,53 e tivemos 128 conversas iniciadas no WhatsApp (média de R$ 10,89 por conversa). Ontem (05/12), assim como nos últimos dias, não houve investimento nem novas conversas, porque a campanha está pausada. O grupo B | Masculino foi o que mais trouxe gente para o WhatsApp até agora. Próximo passo: confirmar com você se já pode reativar a campanha, para não perder o movimento de fim de ano.",
   "alcance_unico": {
-    "ate": "2026-12-05",
+    "ate": "2026-12-06",
     "7": {
       "alcance": 0,
       "impressoes": 0,
       "grupos": {
-        "A | Vestidos": 0,
-        "B | Masculino": 0,
-        "C | Família e Confiança": 0,
+        "E | Black Ofertas com preço": 0,
         "D | Esquenta Black": 0,
-        "E | Black Ofertas com preço": 0
+        "C | Família e Confiança": 0,
+        "B | Masculino": 0,
+        "A | Vestidos": 0
       }
     },
     "14": {
-      "alcance": 3318,
-      "impressoes": 16516,
+      "alcance": 7543,
+      "impressoes": 72092,
       "grupos": {
-        "A | Vestidos": 0,
-        "B | Masculino": 0,
+        "E | Black Ofertas com preço": 4653,
+        "D | Esquenta Black": 5791,
         "C | Família e Confiança": 0,
-        "D | Esquenta Black": 2841,
-        "E | Black Ofertas com preço": 1438
+        "B | Masculino": 0,
+        "A | Vestidos": 0
       }
     },
     "30": {
-      "alcance": 8460,
-      "impressoes": 78631,
+      "alcance": 23519,
+      "impressoes": 157437,
       "grupos": {
-        "A | Vestidos": 537,
-        "B | Masculino": 1661,
-        "C | Família e Confiança": 972,
+        "E | Black Ofertas com preço": 4809,
         "D | Esquenta Black": 5913,
-        "E | Black Ofertas com preço": 4809
+        "C | Família e Confiança": 0,
+        "B | Masculino": 0,
+        "A | Vestidos": 0
       }
     },
     "mes": {
       "alcance": 0,
       "impressoes": 0,
       "grupos": {
-        "A | Vestidos": 0,
-        "B | Masculino": 0,
-        "C | Família e Confiança": 0,
+        "E | Black Ofertas com preço": 0,
         "D | Esquenta Black": 0,
-        "E | Black Ofertas com preço": 0
+        "C | Família e Confiança": 0,
+        "B | Masculino": 0,
+        "A | Vestidos": 0
       }
     },
     "tudo": {
       "alcance": 23519,
       "impressoes": 157437,
       "grupos": {
-        "A | Vestidos": 5527,
-        "B | Masculino": 14904,
-        "C | Família e Confiança": 6479,
+        "E | Black Ofertas com preço": 4809,
         "D | Esquenta Black": 5913,
-        "E | Black Ofertas com preço": 4809
+        "C | Família e Confiança": 6479,
+        "B | Masculino": 14904,
+        "A | Vestidos": 5527
       }
     }
   }
