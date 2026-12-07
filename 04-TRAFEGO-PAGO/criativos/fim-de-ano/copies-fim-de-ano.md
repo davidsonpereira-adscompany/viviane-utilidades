@@ -40,3 +40,15 @@ Oi! Que bom que você viu nosso anúncio de fim de ano. 🎄 Me conta: você pro
 - F1 → anúncio `23860165901610795` (criativo 1670778241178656), grupo F.
 - G1 → anúncio `23860165901630795` (criativo 1819356222843760), grupo G.
 - Público manual 25–55, São Desidério + Sítio Grande 15 km, como nos grupos que funcionaram.
+
+---
+
+## F2 · Reel Vestido rosa (vídeo da cliente de 07/12) — 9:16, 33 s · AGUARDANDO APROVAÇÃO
+**Vídeo:** `reels/reel-vestido-rosa-fim-de-ano__9x16.mp4`. Fala original da modelo (provador de lançamento, cores disponíveis, "vai esgotar rápido"), áudio normalizado. Etiqueta FIM DE ANO nos primeiros 6 s, rótulo VESTIDO DE FESTA enquanto mostra as cores, botão "Chame no WhatsApp →" a partir dos 15 s, legendas queimadas em caixa alta.
+**Grupo:** F | Festas (mesmo público e mesma mensagem pré-preenchida).
+**Texto principal:**
+Lançamento no provador da Viviane: vestido de alça com fivela dourada, em três cores. 🎄
+Peça de festa que vai sair rápido, porque já é sucesso na loja.
+Toque no botão, chame no WhatsApp e a gente separa o seu tamanho antes que acabe.
+**Título:** Lançamento: vestido de festa em 3 cores
+**Descrição:** Chame no WhatsApp e garanta o seu
