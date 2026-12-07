@@ -1,12 +1,12 @@
 {
-  "atualizado_em": "2026-12-07T07:11:20-03:00",
+  "atualizado_em": "2026-12-07T14:58:00-03:00",
   "fonte": "Gerenciador de Anúncios (Meta) — conta 1848623876583730",
   "campanha": {
     "id": "23859297175620795",
     "nome": "VIVIANE | Mensagens WhatsApp | Outubro 2026",
     "inicio": "2026-10-07",
     "orcamento_dia": 30,
-    "status": "PAUSED"
+    "status": "ACTIVE"
   },
   "metas": {
     "faturamento_mes": 110000,
@@ -49,6 +49,16 @@
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
         }
       },
       "vendas": null,
@@ -84,6 +94,16 @@
           "alcance": 0
         },
         "E | Black Ofertas com preço": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -125,6 +145,16 @@
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
         }
       },
       "vendas": null,
@@ -160,6 +190,16 @@
           "alcance": 0
         },
         "E | Black Ofertas com preço": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -201,6 +241,16 @@
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
         }
       },
       "vendas": null,
@@ -236,6 +286,16 @@
           "alcance": 0
         },
         "E | Black Ofertas com preço": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -277,6 +337,16 @@
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
         }
       },
       "vendas": null,
@@ -312,6 +382,16 @@
           "alcance": 0
         },
         "E | Black Ofertas com preço": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -353,6 +433,16 @@
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
         }
       },
       "vendas": null,
@@ -388,6 +478,16 @@
           "alcance": 0
         },
         "E | Black Ofertas com preço": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -429,6 +529,16 @@
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
         }
       },
       "vendas": null,
@@ -464,6 +574,16 @@
           "alcance": 0
         },
         "E | Black Ofertas com preço": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -505,6 +625,16 @@
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
         }
       },
       "vendas": null,
@@ -540,6 +670,16 @@
           "alcance": 0
         },
         "E | Black Ofertas com preço": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -581,6 +721,16 @@
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
         }
       },
       "vendas": null,
@@ -616,6 +766,16 @@
           "alcance": 0
         },
         "E | Black Ofertas com preço": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -657,6 +817,16 @@
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
         }
       },
       "vendas": null,
@@ -692,6 +862,16 @@
           "alcance": 0
         },
         "E | Black Ofertas com preço": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -733,6 +913,16 @@
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
         }
       },
       "vendas": null,
@@ -768,6 +958,16 @@
           "alcance": 0
         },
         "E | Black Ofertas com preço": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -809,6 +1009,16 @@
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
         }
       },
       "vendas": null,
@@ -844,6 +1054,16 @@
           "alcance": 0
         },
         "E | Black Ofertas com preço": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -885,6 +1105,16 @@
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
         }
       },
       "vendas": null,
@@ -920,6 +1150,16 @@
           "alcance": 0
         },
         "E | Black Ofertas com preço": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -961,6 +1201,16 @@
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
         }
       },
       "vendas": null,
@@ -996,6 +1246,16 @@
           "alcance": 0
         },
         "E | Black Ofertas com preço": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -1037,6 +1297,16 @@
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
         }
       },
       "vendas": null,
@@ -1072,6 +1342,16 @@
           "alcance": 0
         },
         "E | Black Ofertas com preço": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -1113,6 +1393,16 @@
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
         }
       },
       "vendas": null,
@@ -1148,6 +1438,16 @@
           "alcance": 0
         },
         "E | Black Ofertas com preço": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
@@ -1189,6 +1489,16 @@
           "investido": 6.89,
           "conversas": 1,
           "alcance": 693
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
         }
       },
       "vendas": null,
@@ -1227,6 +1537,16 @@
           "investido": 27.45,
           "conversas": 3,
           "alcance": 1753
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
         }
       },
       "vendas": null,
@@ -1265,6 +1585,16 @@
           "investido": 16.34,
           "conversas": 1,
           "alcance": 1400
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
         }
       },
       "vendas": null,
@@ -1303,6 +1633,16 @@
           "investido": 14.65,
           "conversas": 0,
           "alcance": 1112
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
         }
       },
       "vendas": null,
@@ -1341,6 +1681,16 @@
           "investido": 16.83,
           "conversas": 2,
           "alcance": 1083
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
         }
       },
       "vendas": null,
@@ -1379,6 +1729,16 @@
           "investido": 5.91,
           "conversas": 0,
           "alcance": 378
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
         }
       },
       "vendas": null,
@@ -1417,6 +1777,16 @@
           "investido": 5.29,
           "conversas": 3,
           "alcance": 316
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
         }
       },
       "vendas": null,
@@ -1455,6 +1825,16 @@
           "investido": 4.63,
           "conversas": 1,
           "alcance": 385
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
         }
       },
       "vendas": null,
@@ -1493,6 +1873,16 @@
           "investido": 9.91,
           "conversas": 0,
           "alcance": 679
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
         }
       },
       "vendas": null,
@@ -1531,6 +1921,16 @@
           "investido": 9.47,
           "conversas": 1,
           "alcance": 679
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
         }
       },
       "vendas": null,
@@ -1569,6 +1969,16 @@
           "investido": 8.75,
           "conversas": 0,
           "alcance": 504
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
         }
       },
       "vendas": null,
@@ -1607,6 +2017,16 @@
           "investido": 2.22,
           "conversas": 0,
           "alcance": 255
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
         }
       },
       "vendas": null,
@@ -1645,6 +2065,16 @@
           "investido": 17.01,
           "conversas": 1,
           "alcance": 932
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
         }
       },
       "vendas": null,
@@ -1683,6 +2113,16 @@
           "investido": 9.98,
           "conversas": 0,
           "alcance": 685
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
         }
       },
       "vendas": null,
@@ -1721,6 +2161,16 @@
           "investido": 9.68,
           "conversas": 0,
           "alcance": 654
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
         }
       },
       "vendas": null,
@@ -1759,6 +2209,16 @@
           "investido": 9.26,
           "conversas": 0,
           "alcance": 675
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
         }
       },
       "vendas": null,
@@ -1797,6 +2257,16 @@
           "investido": 8.11,
           "conversas": 0,
           "alcance": 619
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
         }
       },
       "vendas": null,
@@ -1835,6 +2305,16 @@
           "investido": 9.34,
           "conversas": 0,
           "alcance": 565
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
         }
       },
       "vendas": null,
@@ -1873,6 +2353,16 @@
           "investido": 11.68,
           "conversas": 2,
           "alcance": 791
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
         }
       },
       "vendas": null,
@@ -1911,6 +2401,16 @@
           "investido": 5.83,
           "conversas": 1,
           "alcance": 386
+        },
+        "F | Festas": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "G | Maresia": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
         }
       },
       "vendas": null,
@@ -1918,12 +2418,12 @@
     },
     {
       "data": "2026-11-26",
-      "investido": 8.9,
-      "conversas": 0,
-      "alcance": 593,
-      "impressoes": 992,
-      "cliques": 6,
-      "engajamentos": 6,
+      "investido": 26.05,
+      "conversas": 1,
+      "alcance": 1485,
+      "impressoes": 2422,
+      "cliques": 23,
+      "engajamentos": 23,
       "campanhas": {
         "A | Vestidos": {
           "investido": 0.0,
@@ -1949,6 +2449,16 @@
           "investido": 1.61,
           "conversas": 0,
           "alcance": 146
+        },
+        "F | Festas": {
+          "investido": 9.65,
+          "conversas": 1,
+          "alcance": 580
+        },
+        "G | Maresia": {
+          "investido": 7.5,
+          "conversas": 0,
+          "alcance": 450
         }
       },
       "vendas": null,
@@ -1956,12 +2466,12 @@
     },
     {
       "data": "2026-11-27",
-      "investido": 0,
-      "conversas": 1,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "engajamentos": 0,
+      "investido": 29.44,
+      "conversas": 2,
+      "alcance": 1424,
+      "impressoes": 2508,
+      "cliques": 19,
+      "engajamentos": 22,
       "campanhas": {
         "A | Vestidos": {
           "investido": 0.0,
@@ -1987,6 +2497,16 @@
           "investido": 0.0,
           "conversas": 1,
           "alcance": 0
+        },
+        "F | Festas": {
+          "investido": 15.78,
+          "conversas": 1,
+          "alcance": 789
+        },
+        "G | Maresia": {
+          "investido": 13.66,
+          "conversas": 0,
+          "alcance": 854
         }
       },
       "vendas": null,
@@ -1994,12 +2514,12 @@
     },
     {
       "data": "2026-11-28",
-      "investido": 0,
+      "investido": 30.02,
       "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "engajamentos": 0,
+      "alcance": 1470,
+      "impressoes": 2361,
+      "cliques": 32,
+      "engajamentos": 32,
       "campanhas": {
         "A | Vestidos": {
           "investido": 0.0,
@@ -2025,6 +2545,16 @@
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
+        },
+        "F | Festas": {
+          "investido": 15.05,
+          "conversas": 0,
+          "alcance": 746
+        },
+        "G | Maresia": {
+          "investido": 14.97,
+          "conversas": 0,
+          "alcance": 914
         }
       },
       "vendas": null,
@@ -2032,12 +2562,12 @@
     },
     {
       "data": "2026-11-29",
-      "investido": 0,
+      "investido": 27.06,
       "conversas": 1,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "engajamentos": 0,
+      "alcance": 1489,
+      "impressoes": 2505,
+      "cliques": 24,
+      "engajamentos": 24,
       "campanhas": {
         "A | Vestidos": {
           "investido": 0.0,
@@ -2063,6 +2593,16 @@
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
+        },
+        "F | Festas": {
+          "investido": 12.99,
+          "conversas": 0,
+          "alcance": 714
+        },
+        "G | Maresia": {
+          "investido": 14.07,
+          "conversas": 0,
+          "alcance": 1033
         }
       },
       "vendas": null,
@@ -2070,12 +2610,12 @@
     },
     {
       "data": "2026-11-30",
-      "investido": 0,
-      "conversas": 1,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "engajamentos": 0,
+      "investido": 35.85,
+      "conversas": 7,
+      "alcance": 1842,
+      "impressoes": 3272,
+      "cliques": 52,
+      "engajamentos": 52,
       "campanhas": {
         "A | Vestidos": {
           "investido": 0.0,
@@ -2101,6 +2641,16 @@
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
+        },
+        "F | Festas": {
+          "investido": 17.36,
+          "conversas": 3,
+          "alcance": 963
+        },
+        "G | Maresia": {
+          "investido": 18.49,
+          "conversas": 3,
+          "alcance": 1249
         }
       },
       "vendas": null,
@@ -2108,12 +2658,12 @@
     },
     {
       "data": "2026-12-01",
-      "investido": 0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "engajamentos": 0,
+      "investido": 31.95,
+      "conversas": 3,
+      "alcance": 1847,
+      "impressoes": 2976,
+      "cliques": 30,
+      "engajamentos": 30,
       "campanhas": {
         "A | Vestidos": {
           "investido": 0.0,
@@ -2139,6 +2689,16 @@
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
+        },
+        "F | Festas": {
+          "investido": 16.86,
+          "conversas": 1,
+          "alcance": 1001
+        },
+        "G | Maresia": {
+          "investido": 15.09,
+          "conversas": 2,
+          "alcance": 1085
         }
       },
       "vendas": null,
@@ -2146,12 +2706,12 @@
     },
     {
       "data": "2026-12-02",
-      "investido": 0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "engajamentos": 0,
+      "investido": 26.77,
+      "conversas": 1,
+      "alcance": 1666,
+      "impressoes": 2791,
+      "cliques": 27,
+      "engajamentos": 27,
       "campanhas": {
         "A | Vestidos": {
           "investido": 0.0,
@@ -2177,6 +2737,16 @@
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
+        },
+        "F | Festas": {
+          "investido": 13.15,
+          "conversas": 0,
+          "alcance": 858
+        },
+        "G | Maresia": {
+          "investido": 13.62,
+          "conversas": 1,
+          "alcance": 1107
         }
       },
       "vendas": null,
@@ -2184,12 +2754,12 @@
     },
     {
       "data": "2026-12-03",
-      "investido": 0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "engajamentos": 0,
+      "investido": 28.74,
+      "conversas": 3,
+      "alcance": 1803,
+      "impressoes": 2911,
+      "cliques": 30,
+      "engajamentos": 30,
       "campanhas": {
         "A | Vestidos": {
           "investido": 0.0,
@@ -2215,6 +2785,16 @@
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
+        },
+        "F | Festas": {
+          "investido": 12.56,
+          "conversas": 1,
+          "alcance": 829
+        },
+        "G | Maresia": {
+          "investido": 16.18,
+          "conversas": 2,
+          "alcance": 1231
         }
       },
       "vendas": null,
@@ -2222,12 +2802,12 @@
     },
     {
       "data": "2026-12-04",
-      "investido": 0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "engajamentos": 0,
+      "investido": 23.64,
+      "conversas": 1,
+      "alcance": 1460,
+      "impressoes": 2289,
+      "cliques": 22,
+      "engajamentos": 23,
       "campanhas": {
         "A | Vestidos": {
           "investido": 0.0,
@@ -2253,6 +2833,16 @@
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
+        },
+        "F | Festas": {
+          "investido": 11.23,
+          "conversas": 0,
+          "alcance": 665
+        },
+        "G | Maresia": {
+          "investido": 12.41,
+          "conversas": 1,
+          "alcance": 985
         }
       },
       "vendas": null,
@@ -2260,12 +2850,12 @@
     },
     {
       "data": "2026-12-05",
-      "investido": 0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "engajamentos": 0,
+      "investido": 32.78,
+      "conversas": 1,
+      "alcance": 1867,
+      "impressoes": 3017,
+      "cliques": 33,
+      "engajamentos": 34,
       "campanhas": {
         "A | Vestidos": {
           "investido": 0.0,
@@ -2291,6 +2881,16 @@
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
+        },
+        "F | Festas": {
+          "investido": 13.69,
+          "conversas": 1,
+          "alcance": 832
+        },
+        "G | Maresia": {
+          "investido": 19.09,
+          "conversas": 0,
+          "alcance": 1355
         }
       },
       "vendas": null,
@@ -2298,12 +2898,12 @@
     },
     {
       "data": "2026-12-06",
-      "investido": 0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "engajamentos": 0,
+      "investido": 31.25,
+      "conversas": 1,
+      "alcance": 2045,
+      "impressoes": 3266,
+      "cliques": 34,
+      "engajamentos": 34,
       "campanhas": {
         "A | Vestidos": {
           "investido": 0.0,
@@ -2329,6 +2929,16 @@
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
+        },
+        "F | Festas": {
+          "investido": 12.27,
+          "conversas": 0,
+          "alcance": 869
+        },
+        "G | Maresia": {
+          "investido": 18.98,
+          "conversas": 1,
+          "alcance": 1501
         }
       },
       "vendas": null,
@@ -2336,12 +2946,12 @@
     },
     {
       "data": "2026-12-07",
-      "investido": 0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "engajamentos": 0,
+      "investido": 31.87,
+      "conversas": 1,
+      "alcance": 2108,
+      "impressoes": 3195,
+      "cliques": 30,
+      "engajamentos": 30,
       "campanhas": {
         "A | Vestidos": {
           "investido": 0.0,
@@ -2367,6 +2977,16 @@
           "investido": 0.0,
           "conversas": 0,
           "alcance": 0
+        },
+        "F | Festas": {
+          "investido": 12.65,
+          "conversas": 1,
+          "alcance": 873
+        },
+        "G | Maresia": {
+          "investido": 19.32,
+          "conversas": 0,
+          "alcance": 1489
         }
       },
       "vendas": null,
@@ -2374,6 +2994,26 @@
     }
   ],
   "grupos": [
+    {
+      "id": "23860165868960795",
+      "nome": "G | Maresia: camiseta e bermuda | 25-55 | São Desidério + Sítio Grande 15km",
+      "investido": 183.38,
+      "conversas": 10,
+      "alcance": 5219,
+      "impressoes": 19153,
+      "cliques": 198,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "23860165868840795",
+      "nome": "F | Festas: vestidos e alfaiataria | 25-55 | São Desidério + Sítio Grande 15km",
+      "investido": 163.24,
+      "conversas": 9,
+      "alcance": 3653,
+      "impressoes": 13382,
+      "cliques": 152,
+      "status": "ACTIVE"
+    },
     {
       "id": "23859954102110795",
       "nome": "E | Black Ofertas com preço | 25-55 | São Desidério + Sítio Grande 15km",
@@ -2426,6 +3066,28 @@
     }
   ],
   "anuncios": [
+    {
+      "id": "23860165901630795",
+      "nome": "G1 | Carrossel Camisetas Maresia R$ 89,90",
+      "grupo": "G",
+      "investido": 183.38,
+      "conversas": 10,
+      "alcance": 5219,
+      "impressoes": 19153,
+      "cliques": 198,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "23860165901610795",
+      "nome": "F1 | Carrossel Festas de fim de ano (vestidos + alfaiataria)",
+      "grupo": "F",
+      "investido": 163.24,
+      "conversas": 9,
+      "alcance": 3653,
+      "impressoes": 13382,
+      "cliques": 152,
+      "status": "ACTIVE"
+    },
     {
       "id": "23860037449000795",
       "nome": "E3 | Carrossel Camisetas Maresia R$ 89,90 v3 (preço na etiqueta)",
@@ -2759,64 +3421,75 @@
     "2026-12-04T07:10:00-03:00",
     "2026-12-05T07:10:00-03:00",
     "2026-12-06T07:10:00-03:00",
-    "2026-12-07T07:11:20-03:00"
+    "2026-12-07T07:11:20-03:00",
+    "2026-12-07T14:58:00-03:00"
   ],
-  "leitura": "<strong>A campanha ficou pausada a semana inteira e nenhum centavo novo foi investido desde 26/11.</strong> Desde o início, em 07/10, já foram investidos R$ 1.393,53 e geraram 128 conversas no WhatsApp, um custo médio de R$ 10,89 por conversa; ontem (06/12) não houve investimento nem pessoas novas alcançadas. O grupo que mais trouxe gente até agora foi o Esquenta Black, com 25 conversas. Próximo passo: o gestor precisa decidir se é hora de retomar os anúncios para aproveitar o restante do mês.",
+  "leitura": "<strong>O movimento pelo WhatsApp continua, mas ficou mais caro nos últimos dias.</strong> Desde 07/10 já foram investidos R$ 1.740,05 e geradas 147 conversas no WhatsApp, a um custo médio de R$ 11,84 por conversa; ontem (06/12) o investimento foi de R$ 31,25 e trouxe 1 nova conversa. O grupo que mais está trazendo gente agora é o G | Maresia, seguido de perto pelo F | Festas, os dois da campanha de Fim de Ano. Próximo passo: acompanhar de perto o custo por conversa nos próximos dias para ver se é uma variação pontual ou se vale ajustar algo nesses grupos.",
   "alcance_unico": {
     "ate": "2026-12-07",
     "7": {
-      "alcance": 0,
-      "impressoes": 0,
+      "alcance": 5783,
+      "impressoes": 20459,
       "grupos": {
         "A | Vestidos": 0,
         "B | Masculino": 0,
         "C | Família e Confiança": 0,
         "D | Esquenta Black": 0,
-        "E | Black Ofertas com preço": 0
+        "E | Black Ofertas com preço": 0,
+        "F | Festas": 3015,
+        "G | Maresia": 4476
       }
     },
     "14": {
-      "alcance": 2432,
-      "impressoes": 8543,
+      "alcance": 8172,
+      "impressoes": 41078,
       "grupos": {
         "A | Vestidos": 0,
         "B | Masculino": 0,
         "C | Família e Confiança": 0,
         "D | Esquenta Black": 2020,
-        "E | Black Ofertas com preço": 990
+        "E | Black Ofertas com preço": 990,
+        "F | Festas": 3653,
+        "G | Maresia": 5219
       }
     },
     "30": {
-      "alcance": 7057,
-      "impressoes": 65935,
+      "alcance": 11675,
+      "impressoes": 98470,
       "grupos": {
         "A | Vestidos": 0,
         "B | Masculino": 0,
         "C | Família e Confiança": 0,
         "D | Esquenta Black": 5463,
-        "E | Black Ofertas com preço": 4096
+        "E | Black Ofertas com preço": 4096,
+        "F | Festas": 3653,
+        "G | Maresia": 5219
       }
     },
     "mes": {
-      "alcance": 0,
-      "impressoes": 0,
+      "alcance": 5783,
+      "impressoes": 20459,
       "grupos": {
         "A | Vestidos": 0,
         "B | Masculino": 0,
         "C | Família e Confiança": 0,
         "D | Esquenta Black": 0,
-        "E | Black Ofertas com preço": 0
+        "E | Black Ofertas com preço": 0,
+        "F | Festas": 3015,
+        "G | Maresia": 4476
       }
     },
     "tudo": {
-      "alcance": 23519,
-      "impressoes": 157437,
+      "alcance": 26690,
+      "impressoes": 189972,
       "grupos": {
         "A | Vestidos": 5527,
         "B | Masculino": 14904,
         "C | Família e Confiança": 6479,
         "D | Esquenta Black": 5913,
-        "E | Black Ofertas com preço": 4809
+        "E | Black Ofertas com preço": 4809,
+        "F | Festas": 3653,
+        "G | Maresia": 5219
       }
     }
   }
