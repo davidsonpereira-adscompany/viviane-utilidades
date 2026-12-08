@@ -43,7 +43,7 @@ Oi! Que bom que você viu nosso anúncio de fim de ano. 🎄 Me conta: você pro
 
 ---
 
-## F2 · Reel Vestido rosa (vídeo da cliente de 07/12) — 9:16, 33 s · AGUARDANDO APROVAÇÃO
+## F2 · Reel Vestido rosa (vídeo da cliente de 07/12) — 9:16, 33 s · NO AR (08/12/2026)
 **Vídeo:** `reels/reel-vestido-rosa-fim-de-ano__9x16.mp4`. Fala original da modelo (provador de lançamento, cores disponíveis, "vai esgotar rápido"), áudio normalizado. Etiqueta FIM DE ANO nos primeiros 6 s, rótulo VESTIDO DE FESTA enquanto mostra as cores, botão "Chame no WhatsApp →" a partir dos 15 s, legendas queimadas em caixa alta.
 **Grupo:** F | Festas (mesmo público e mesma mensagem pré-preenchida).
 **Texto principal:**
@@ -52,3 +52,6 @@ Peça de festa que vai sair rápido, porque já é sucesso na loja.
 Toque no botão, chame no WhatsApp e a gente separa o seu tamanho antes que acabe.
 **Título:** Lançamento: vestido de festa em 3 cores
 **Descrição:** Chame no WhatsApp e garanta o seu
+
+## No ar (08/12/2026)
+- F2 → anúncio `23860292545250795` (criativo 1750901336629275, vídeo 1711089923725297, capa ed61c0b9dc8831cbdaa0943a4878f882), grupo F, ao lado do F1. Aprovado pelo Davidson em 08/12.
