@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Maquiagens a R$ 10 — Orientações</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--lilas:#9B7DB8;--lilas2:#7A5C99;--lilas-bg:#F3EEF8;--ink:#1E1A24;--dim:#5E5868;--line:#E6E0EE;--paper:#FFFFFF;--ok:#2E9E6B;--ok-bg:#E9F6EF;--warn:#C9741B;--warn-bg:#FBF1E5}
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#fff;color:var(--ink);font-family:'Inter',-apple-system,Helvetica,Arial,sans-serif;font-size:11.2pt;line-height:1.55;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:295mm;padding:14mm 17mm 10mm;overflow:hidden;display:flex;flex-direction:column;page-break-after:always;position:relative;background:var(--paper)}
+.page:last-child{page-break-after:auto}
+.foot{margin-top:auto;flex-shrink:0;display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:4mm;font-size:8.5pt;color:var(--dim)}
+.foot b{color:var(--lilas2);font-weight:700}
+.kicker{font-size:8.5pt;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--lilas);margin-bottom:3mm}
+h1{font-family:'Playfair Display',Georgia,serif;font-size:30pt;line-height:1.12;color:var(--ink);margin-bottom:4mm}
+h1 span{color:var(--lilas)}
+h2{font-family:'Playfair Display',Georgia,serif;font-size:19pt;line-height:1.2;margin-bottom:2.5mm}
+h3{font-size:11.5pt;font-weight:700;margin-bottom:1.5mm}
+p{margin-bottom:3mm}
+.lead{font-size:12pt;color:var(--dim);max-width:150mm}
+.cover{justify-content:flex-start}
+.cover .logo{width:52mm;margin:0 0 10mm -4mm}
+.cover .band{background:var(--lilas-bg);border-radius:14px;padding:8mm 9mm;margin-top:10mm}
+.cover .band p{margin:0 0 2mm}
+.cover .meta{display:flex;gap:12mm;margin-top:8mm;font-size:9.5pt;color:var(--dim)}
+.cover .meta b{display:block;color:var(--ink);font-size:11pt}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:5mm;margin:3mm 0}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4mm;margin:3mm 0}
+.card{border:1px solid var(--line);border-radius:12px;padding:5mm 5.5mm;background:#fff}
+.card .n{display:inline-flex;align-items:center;justify-content:center;width:8mm;height:8mm;border-radius:50%;background:var(--lilas);color:#fff;font-weight:800;font-size:10pt;margin-bottom:2.5mm}
+.card p{font-size:10.2pt;color:var(--dim);margin:0}
+.card p+p{margin-top:2mm}
+.soft{background:var(--lilas-bg);border:none}
+.box{border-left:4px solid var(--lilas);background:var(--lilas-bg);border-radius:0 10px 10px 0;padding:4mm 5.5mm;margin:3mm 0;font-size:10.5pt}
+.box.ok{border-left-color:var(--ok);background:var(--ok-bg)}
+.box.warn{border-left-color:var(--warn);background:var(--warn-bg)}
+.box b{font-weight:700}
+ul{list-style:none;margin:2mm 0 3mm}
+ul li{position:relative;padding-left:6mm;margin-bottom:1.4mm;font-size:10.4pt}
+ul li::before{content:"";position:absolute;left:0;top:.42em;width:2.6mm;height:2.6mm;border-radius:50%;background:var(--lilas)}
+ul.check li::before{content:"✓";background:none;color:var(--ok);font-weight:800;top:0;font-size:11pt}
+.math{display:grid;grid-template-columns:1fr 1fr 1fr;gap:3mm;margin:3mm 0}
+.math div{background:var(--lilas-bg);border-radius:10px;padding:4mm;text-align:center}
+.math b{display:block;font-size:17pt;color:var(--lilas2);font-family:'Playfair Display',serif;line-height:1.1;margin-bottom:1mm}
+.math span{font-size:9.2pt;color:var(--dim)}
+.script{background:#FAF8FC;border:1px solid var(--line);border-radius:12px;padding:3mm 5mm;margin-bottom:2.2mm}
+.script .who{font-size:8.5pt;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--lilas);margin-bottom:1.5mm}
+.script p{font-size:10.4pt;margin:0}
+.script p+p{margin-top:1.5mm}
+.bubble{display:inline-block;background:#DCF8C6;border-radius:10px;padding:2.5mm 4mm;font-size:10.2pt;line-height:1.5;max-width:150mm}
+.timeline{margin:3mm 0}
+.timeline .row{display:grid;grid-template-columns:34mm 1fr;gap:4mm;padding:2.2mm 0;border-bottom:1px dashed var(--line)}
+.timeline .row:last-child{border-bottom:none}
+.timeline .when{font-weight:800;color:var(--lilas2);font-size:10.5pt}
+.timeline .what{font-size:10.4pt;color:var(--ink)}
+.timeline .what small{display:block;color:var(--dim);font-size:9.5pt;margin-top:.5mm}
+table{width:100%;border-collapse:collapse;margin:2mm 0 3mm;font-size:10.2pt}
+th{text-align:left;font-size:8.5pt;letter-spacing:.08em;text-transform:uppercase;color:var(--lilas);border-bottom:2px solid var(--lilas-bg);padding:2mm 2mm}
+td{padding:2.4mm 2mm;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{font-weight:700;width:38mm}
+.tag{display:inline-block;background:var(--lilas);color:#fff;font-size:8.2pt;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:1mm 2.6mm;border-radius:20px;margin-left:2mm;vertical-align:middle}
+.tag.gray{background:#B8B2C2}
+</style>
+</head>
+<body>
+
+<!-- PÁGINA 1 · CAPA -->
+<section class="page cover">
+  <img class="logo" src="logo-viviane.jpg" alt="Viviane Utilidades Modas">
+  <div class="kicker">Orientações para a loja · Dezembro de 2026</div>
+  <h1>Maquiagens a <span>R$ 10</span>:<br>como transformar a ideia em vendas</h1>
+  <p class="lead">A Ana teve a ideia de divulgar maquiagens a R$ 10 junto com os anúncios de fim de ano. Este guia mostra como usar essa ideia para trazer mais gente para a loja, vender mais por cliente e aproveitar a época de amigo secreto, sem gastar mais em anúncio.</p>
+  <div class="band">
+    <p><b>O que você vai encontrar aqui</b></p>
+    <p>1. Por que a ideia é boa e qual é o papel certo do item de R$ 10.</p>
+    <p>2. As quatro frentes de trabalho, da lista de transmissão ao anúncio.</p>
+    <p>3. O material que precisamos de vocês e como gravar.</p>
+    <p>4. Roteiro do vídeo e respostas prontas para o WhatsApp.</p>
+    <p>5. Calendário até o Natal e como vamos medir.</p>
+  </div>
+  <div class="meta">
+    <div><b>Viviane Utilidades Modas</b>São Desidério · BA</div>
+    <div><b>Preparado por</b>ADS Company</div>
+    <div><b>Data</b>08 de dezembro de 2026</div>
+  </div>
+  <div class="foot"><span>Maquiagens a R$ 10 · Orientações</span><span><b>ADS Company</b> · Viviane Utilidades Modas</span></div>
+</section>
+
+<!-- PÁGINA 2 · A IDEIA -->
+<section class="page">
+  <div class="kicker">Parte 1</div>
+  <h2>A ideia é boa. O segredo é o papel do item de R$ 10.</h2>
+  <p class="lead">Maquiagem a R$ 10 chama atenção, é fácil de decidir e cabe em qualquer bolso. Em dezembro ela ganha um motivo a mais: vira presente de amigo secreto. Só que ela não paga a conta sozinha. Ela precisa ser a porta de entrada.</p>
+
+  <div class="grid3">
+    <div class="card soft"><div class="n">1</div><h3>Porta de entrada</h3><p>Quem procura "presente até R$ 10" para o amigo secreto encontra a solução na Viviane e entra na loja.</p></div>
+    <div class="card soft"><div class="n">2</div><h3>Venda adicional</h3><p>Quem veio pelo vestido ou pela camiseta Maresia ouve "leva uma maquiagem por R$ 10 junto" e o valor da compra sobe.</p></div>
+    <div class="card soft"><div class="n">3</div><h3>Movimento na loja</h3><p>Mais gente passando pela porta em dezembro significa mais olhos no look de festa, que é onde está o lucro.</p></div>
+  </div>
+
+  <h3 style="margin-top:3mm">Por que não anunciar só a maquiagem e pronto?</h3>
+  <p>Hoje cada pessoa que chega no WhatsApp pelos anúncios custa, em média, R$ 12. Se o anúncio vende só um item de R$ 10, a conta não fecha. Veja:</p>
+  <div class="math">
+    <div><b>R$ 12</b><span>é o que custa trazer uma pessoa pelo anúncio</span></div>
+    <div><b>R$ 10</b><span>é o que a maquiagem vale sozinha</span></div>
+    <div><b>R$ 89 a R$ 200</b><span>é o que a mesma pessoa gasta quando leva camiseta ou vestido</span></div>
+  </div>
+  <div class="box ok"><b>A conta fecha quando a maquiagem acompanha o look.</b> Por isso, em todo anúncio e em toda conversa, a maquiagem aparece junto com a peça de festa, nunca sozinha. A única exceção é um anúncio de teste, explicado na próxima página.</div>
+
+  <h3 style="margin-top:2mm">O que esperar dessa frente</h3>
+  <ul>
+    <li>Mais conversas no WhatsApp perguntando sobre presentes baratos, principalmente entre 10 e 22 de dezembro.</li>
+    <li>Mais gente na loja escolhendo maquiagem e vendo as peças de festa no caminho.</li>
+    <li>Compras maiores: a cliente que ia levar só o vestido leva o vestido e duas maquiagens.</li>
+    <li>Pouco lucro nas maquiagens em si. O ganho está no movimento e no look de festa.</li>
+  </ul>
+  <div class="foot"><span>Parte 1 · A ideia</span><span><b>ADS Company</b> · Viviane Utilidades Modas</span></div>
+</section>
+
+<!-- PÁGINA 3 · AS 4 FRENTES -->
+<section class="page">
+  <div class="kicker">Parte 2</div>
+  <h2>As quatro frentes de trabalho</h2>
+  <p class="lead">Começamos pelo que não custa nada e já traz resultado. Os anúncios entram quando o material estiver pronto. O orçamento dos anúncios continua o mesmo de hoje.</p>
+
+  <div class="card" style="margin-bottom:3.5mm"><h3>Frente 1 · Story e lista de transmissão <span class="tag">custo zero</span></h3>
+    <p style="font-size:10.4pt;color:var(--dim);margin:0 0 1.5mm">Quem já comprou na Viviane é quem compra mais rápido. Antes de pagar para alcançar gente nova, avisamos quem já conhece a loja.</p>
+    <ul>
+      <li>Story no Instagram e no WhatsApp com a bancada das maquiagens: "Achadinhos de R$ 10 para o amigo secreto".</li>
+      <li>Mensagem na lista de transmissão para as clientes salvas no celular da loja, com foto e convite para passar na loja.</li>
+      <li>Repetir o story duas vezes por semana até o dia 23, sempre mostrando itens diferentes.</li>
+    </ul>
+  </div>
+
+  <div class="card" style="margin-bottom:3.5mm"><h3>Frente 2 · Anúncio "Amigo secreto até R$ 10? Resolvido." <span class="tag">principal</span></h3>
+    <p style="font-size:10.4pt;color:var(--dim);margin:0 0 1.5mm">Entra no grupo de anúncios de festas, que já alcança quem está organizando confraternização e amigo secreto. A maquiagem abre a conversa e o look de festa aparece junto.</p>
+    <ul>
+      <li>Vídeo curto da bancada ou carrossel com 6 a 8 itens, cada um com "R$ 10".</li>
+      <li>Botão do WhatsApp com a mesma mensagem dos outros anúncios. A Viviane responde e convida para a loja.</li>
+    </ul>
+  </div>
+
+  <div class="card" style="margin-bottom:3.5mm"><h3>Frente 3 · Anúncio só das maquiagens <span class="tag gray">teste</span></h3>
+    <p style="font-size:10.4pt;color:var(--dim);margin:0 0 1.5mm">Um anúncio separado, falando apenas das maquiagens a R$ 10, para medir se o item sozinho traz gente para a loja a um custo que compense. Ele roda com uma fatia pequena do orçamento atual.</p>
+    <ul>
+      <li>Roda por 7 dias. Se cada conversa sair por menos de R$ 5, continua. Se passar disso, pausa e a maquiagem segue só dentro do anúncio de festas.</li>
+      <li>Serve também para descobrir quais itens as pessoas mais perguntam.</li>
+    </ul>
+  </div>
+
+  <div class="card"><h3>Frente 4 · Oferta dentro da conversa <span class="tag">todo dia</span></h3>
+    <p style="font-size:10.4pt;color:var(--dim);margin:0 0 1.5mm">É a frente mais simples e a que mais rende. Em toda conversa de vestido ou camiseta, a Viviane oferece a maquiagem como complemento. As respostas prontas estão na Parte 4.</p>
+  </div>
+  <div class="foot"><span>Parte 2 · As quatro frentes</span><span><b>ADS Company</b> · Viviane Utilidades Modas</span></div>
+</section>
+
+<!-- PÁGINA 4 · MATERIAL -->
+<section class="page">
+  <div class="kicker">Parte 3</div>
+  <h2>O material que precisamos de vocês</h2>
+  <p class="lead">Com estes quatro itens montamos o story, a mensagem da lista e os anúncios no mesmo dia em que chegarem. Pode mandar tudo pelo grupo do WhatsApp.</p>
+
+  <div class="grid2">
+    <div class="card soft"><div class="n">1</div><h3>Vídeo da bancada</h3><p>Vertical, de 20 a 30 segundos, igual ao do vestido. Mostra a bancada, pega dois ou três itens na mão e fala "tudo a R$ 10".</p></div>
+    <div class="card soft"><div class="n">2</div><h3>Fotos dos itens</h3><p>De 6 a 8 maquiagens, uma por foto, em fundo limpo (balcão claro ou um pano liso). Sem outros produtos atrás.</p></div>
+    <div class="card soft"><div class="n">3</div><h3>Lista do que tem</h3><p>Batom, base, rímel, paleta, o que for. Com a quantidade aproximada de cada um. Se o estoque for pequeno, o anúncio diz "enquanto durar".</p></div>
+    <div class="card soft"><div class="n">4</div><h3>Combo "3 por R$ 25"</h3><p>Topam? Ajuda a vender mais de uma por pessoa e deixa a conta melhor, sem tirar o apelo do R$ 10.</p></div>
+  </div>
+
+  <h3 style="margin-top:3mm">Como gravar o vídeo em cinco passos</h3>
+  <ul class="check">
+    <li><b>Luz na frente, não atrás.</b> Grave de frente para a vitrine ou para a porta da loja, de dia. Nunca com a janela nas costas.</li>
+    <li><b>Celular em pé, de perto.</b> A bancada e as mãos precisam encher a tela. Um passo mais perto do que parece natural fica certo.</li>
+    <li><b>Fale olhando para a câmera no começo.</b> Os três primeiros segundos decidem se a pessoa continua vendo.</li>
+    <li><b>Diga o preço e o convite.</b> "Tudo a R$ 10" e "chama no WhatsApp ou passa aqui na loja".</li>
+    <li><b>Uma tomada só, sem cortar.</b> A edição, as legendas e o botão a gente coloca.</li>
+  </ul>
+
+  <div class="foot"><span>Parte 3 · O material</span><span><b>ADS Company</b> · Viviane Utilidades Modas</span></div>
+</section>
+
+<!-- PÁGINA 5 · ROTEIRO + WHATSAPP -->
+<section class="page">
+  <div class="kicker">Parte 3 · continuação</div>
+  <h2>Roteiro do vídeo e respostas prontas</h2>
+  <h3 style="margin-top:2mm">Roteiro sugerido (25 segundos)</h3>
+  <div class="script">
+    <div class="who">0 a 5 segundos · a abertura</div>
+    <p>"Amigo secreto até dez reais? Aqui na Viviane resolveu."</p>
+  </div>
+  <div class="script">
+    <div class="who">5 a 18 segundos · mostrando a bancada</div>
+    <p>"Olha só: batom, base, rímel, paleta... tudo a R$ 10. Tem cor pra todo mundo e dá pra montar um presente lindo."</p>
+  </div>
+  <div class="script">
+    <div class="who">18 a 25 segundos · o convite</div>
+    <p>"Chama a gente no WhatsApp ou passa aqui na loja. Enquanto durar!"</p>
+  </div>
+  <div class="box warn"><b>Atenção à validade.</b> Antes de gravar, vale conferir a validade dos itens. Produto vencido em anúncio gera reclamação e devolução.</div>
+
+  <h3 style="margin-top:4mm">No WhatsApp, três situações</h3>
+  <p style="font-size:10.4pt;color:var(--dim)">Textos prontos para a Viviane copiar e colar. Pode adaptar o tom, mas vale manter a oferta da maquiagem em toda conversa.</p>
+  <div class="script">
+    <div class="who">Quando perguntam do vestido ou da camiseta</div>
+    <p class="bubble">Separei o seu tamanho! 💜 Aproveita que estamos com maquiagens a R$ 10 na loja: leva um batom ou uma paleta junto e já sai pronta pra festa. Quer que eu guarde alguma pra você?</p>
+  </div>
+  <div class="script">
+    <div class="who">Quando perguntam só das maquiagens</div>
+    <p class="bubble">Tudo a R$ 10, e levando 3 sai por R$ 25! 💄 Tem batom, base, rímel e paleta. Passa aqui na loja pra escolher as cores, e dá uma olhada nos vestidos de festa que acabaram de chegar. Quer que eu mande foto?</p>
+  </div>
+  <div class="script">
+    <div class="who">Quando pedem presente de amigo secreto</div>
+    <p class="bubble">Amigo secreto resolvido! 🎁 Maquiagem a R$ 10, e se quiser caprichar, levando 3 sai por R$ 25. Posso montar um kit pra você. Qual o valor combinado?</p>
+  </div>
+
+  <div class="foot"><span>Parte 3 · Roteiro e WhatsApp</span><span><b>ADS Company</b> · Viviane Utilidades Modas</span></div>
+</section>
+
+<!-- PÁGINA 6 · CALENDÁRIO + MEDIÇÃO -->
+<section class="page">
+  <div class="kicker">Parte 4</div>
+  <h2>Calendário até o Natal e como vamos medir</h2>
+  <p class="lead">O calendário depende do material chegar até o dia 10. Se atrasar, tudo desloca na mesma medida, e a semana forte do amigo secreto encurta.</p>
+  <h3 style="margin-top:2mm">Calendário até o Natal</h3>
+  <div class="timeline">
+    <div class="row"><div class="when">Até 10/12</div><div class="what">Vocês mandam vídeo, fotos, lista e a resposta sobre o combo.<small>No mesmo dia sobem o story e a mensagem da lista de transmissão.</small></div></div>
+    <div class="row"><div class="when">11 a 12/12</div><div class="what">Anúncio "Amigo secreto até R$ 10" no ar no grupo de festas e anúncio de teste só das maquiagens.</div></div>
+    <div class="row"><div class="when">13 a 20/12</div><div class="what">Semana forte do amigo secreto. Story duas vezes por semana com itens diferentes.<small>No dia 18 avaliamos o anúncio de teste: continua ou pausa.</small></div></div>
+    <div class="row"><div class="when">21 a 24/12</div><div class="what">Última chamada: "ainda dá tempo, presente pronto na hora". Foco total em quem está em cima da hora.</div></div>
+  </div>
+
+  <h3 style="margin-top:2mm">Como vamos medir</h3>
+  <table>
+    <tr><th>O que anotar</th><th>Quem anota</th><th>Para quê</th></tr>
+    <tr><td>Maquiagens vendidas por dia</td><td>Viviane, no fechamento</td><td>Saber se a ideia está girando</td></tr>
+    <tr><td>Quantas compras levaram maquiagem junto com peça</td><td>Viviane</td><td>Medir a venda adicional, que é o ganho real</td></tr>
+    <tr><td>Conversas e custo por conversa</td><td>ADS Company, no painel</td><td>Decidir se o anúncio de teste continua</td></tr>
+  </table>
+  <div class="box"><b>Uma anotação simples no caderno ou no celular resolve.</b> Na parcial de segunda-feira a gente junta tudo e mostra o resultado da frente das maquiagens separado do resto.</div>
+  <div class="foot"><span>Parte 4 · Calendário e medição</span><span><b>ADS Company</b> · Viviane Utilidades Modas</span></div>
+</section>
+
+</body>
+</html>
