@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-07T14:58:00-03:00",
+  "atualizado_em": "2026-12-08T07:08:00-03:00",
   "fonte": "Gerenciador de Anúncios (Meta) — conta 1848623876583730",
   "campanha": {
     "id": "23859297175620795",
@@ -2898,10 +2898,10 @@
     },
     {
       "data": "2026-12-06",
-      "investido": 31.25,
+      "investido": 31.39,
       "conversas": 1,
-      "alcance": 2045,
-      "impressoes": 3266,
+      "alcance": 2051,
+      "impressoes": 3274,
       "cliques": 34,
       "engajamentos": 34,
       "campanhas": {
@@ -2931,14 +2931,14 @@
           "alcance": 0
         },
         "F | Festas": {
-          "investido": 12.27,
+          "investido": 12.36,
           "conversas": 0,
-          "alcance": 869
+          "alcance": 872
         },
         "G | Maresia": {
-          "investido": 18.98,
+          "investido": 19.03,
           "conversas": 1,
-          "alcance": 1501
+          "alcance": 1503
         }
       },
       "vendas": null,
@@ -2946,12 +2946,12 @@
     },
     {
       "data": "2026-12-07",
-      "investido": 31.87,
+      "investido": 48.25,
       "conversas": 1,
-      "alcance": 2108,
-      "impressoes": 3195,
-      "cliques": 30,
-      "engajamentos": 30,
+      "alcance": 2996,
+      "impressoes": 4965,
+      "cliques": 45,
+      "engajamentos": 45,
       "campanhas": {
         "A | Vestidos": {
           "investido": 0.0,
@@ -2979,14 +2979,62 @@
           "alcance": 0
         },
         "F | Festas": {
-          "investido": 12.65,
+          "investido": 18.69,
           "conversas": 1,
-          "alcance": 873
+          "alcance": 1249
         },
         "G | Maresia": {
-          "investido": 19.32,
+          "investido": 29.56,
           "conversas": 0,
-          "alcance": 1489
+          "alcance": 2150
+        }
+      },
+      "vendas": null,
+      "valor_vendido": null
+    },
+    {
+      "data": "2026-12-08",
+      "investido": 1.34,
+      "conversas": 0,
+      "alcance": 102,
+      "impressoes": 136,
+      "cliques": 0,
+      "engajamentos": 0,
+      "campanhas": {
+        "A | Vestidos": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "B | Masculino": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "C | Família e Confiança": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "D | Esquenta Black": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "E | Black Ofertas com preço": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
+        },
+        "F | Festas": {
+          "investido": 0.31,
+          "conversas": 0,
+          "alcance": 28
+        },
+        "G | Maresia": {
+          "investido": 1.03,
+          "conversas": 0,
+          "alcance": 81
         }
       },
       "vendas": null,
@@ -2997,21 +3045,19 @@
     {
       "id": "23860165868960795",
       "nome": "G | Maresia: camiseta e bermuda | 25-55 | São Desidério + Sítio Grande 15km",
-      "investido": 183.38,
+      "investido": 194.7,
       "conversas": 10,
-      "alcance": 5219,
-      "impressoes": 19153,
-      "cliques": 198,
+      "alcance": 5525,
+      "impressoes": 20400,
       "status": "ACTIVE"
     },
     {
       "id": "23860165868840795",
       "nome": "F | Festas: vestidos e alfaiataria | 25-55 | São Desidério + Sítio Grande 15km",
-      "investido": 163.24,
+      "investido": 169.68,
       "conversas": 9,
-      "alcance": 3653,
-      "impressoes": 13382,
-      "cliques": 152,
+      "alcance": 3787,
+      "impressoes": 14035,
       "status": "ACTIVE"
     },
     {
@@ -3021,7 +3067,6 @@
       "conversas": 17,
       "alcance": 4809,
       "impressoes": 26564,
-      "cliques": 157,
       "status": "CAMPAIGN_PAUSED"
     },
     {
@@ -3031,7 +3076,6 @@
       "conversas": 25,
       "alcance": 5913,
       "impressoes": 47508,
-      "cliques": 330,
       "status": "CAMPAIGN_PAUSED"
     },
     {
@@ -3041,7 +3085,6 @@
       "conversas": 22,
       "alcance": 6479,
       "impressoes": 18769,
-      "cliques": 116,
       "status": "PAUSED"
     },
     {
@@ -3051,7 +3094,6 @@
       "conversas": 54,
       "alcance": 14904,
       "impressoes": 47803,
-      "cliques": 257,
       "status": "PAUSED"
     },
     {
@@ -3061,7 +3103,6 @@
       "conversas": 10,
       "alcance": 5527,
       "impressoes": 16793,
-      "cliques": 96,
       "status": "PAUSED"
     }
   ],
@@ -3070,22 +3111,22 @@
       "id": "23860165901630795",
       "nome": "G1 | Carrossel Camisetas Maresia R$ 89,90",
       "grupo": "G",
-      "investido": 183.38,
+      "investido": 194.66,
       "conversas": 10,
-      "alcance": 5219,
-      "impressoes": 19153,
-      "cliques": 198,
+      "alcance": 5525,
+      "impressoes": 20398,
+      "cliques": 207,
       "status": "ACTIVE"
     },
     {
       "id": "23860165901610795",
       "nome": "F1 | Carrossel Festas de fim de ano (vestidos + alfaiataria)",
       "grupo": "F",
-      "investido": 163.24,
+      "investido": 169.68,
       "conversas": 9,
-      "alcance": 3653,
-      "impressoes": 13382,
-      "cliques": 152,
+      "alcance": 3787,
+      "impressoes": 14035,
+      "cliques": 158,
       "status": "ACTIVE"
     },
     {
@@ -3422,74 +3463,75 @@
     "2026-12-05T07:10:00-03:00",
     "2026-12-06T07:10:00-03:00",
     "2026-12-07T07:11:20-03:00",
-    "2026-12-07T14:58:00-03:00"
+    "2026-12-07T14:58:00-03:00",
+    "2026-12-08T07:08:00-03:00"
   ],
-  "leitura": "<strong>O movimento pelo WhatsApp continua, mas ficou mais caro nos últimos dias.</strong> Desde 07/10 já foram investidos R$ 1.740,05 e geradas 147 conversas no WhatsApp, a um custo médio de R$ 11,84 por conversa; ontem (06/12) o investimento foi de R$ 31,25 e trouxe 1 nova conversa. O grupo que mais está trazendo gente agora é o G | Maresia, seguido de perto pelo F | Festas, os dois da campanha de Fim de Ano. Próximo passo: acompanhar de perto o custo por conversa nos próximos dias para ver se é uma variação pontual ou se vale ajustar algo nesses grupos.",
+  "leitura": "<strong>De 07 de outubro até ontem, a Viviane Utilidades investiu R$ 1.757,91 em anúncios e já gerou 147 conversas no WhatsApp, um custo médio de R$ 11,96 por conversa.</strong> Ontem (07/12) o investimento foi de R$ 48,25 e trouxe 1 conversa; o grupo Maresia é o que mais vem trazendo pessoas para conversar, seguido de perto pelo grupo Festas, os dois ativos hoje. Nos últimos dias o custo por conversa subiu um pouco, então o próximo passo é acompanhar de perto essa semana e ajustar o que for preciso para manter esse custo saudável.",
   "alcance_unico": {
-    "ate": "2026-12-07",
+    "ate": "2026-12-08",
     "7": {
-      "alcance": 5783,
-      "impressoes": 20459,
+      "alcance": 5809,
+      "impressoes": 19383,
       "grupos": {
-        "A | Vestidos": 0,
-        "B | Masculino": 0,
-        "C | Família e Confiança": 0,
-        "D | Esquenta Black": 0,
+        "G | Maresia": 4521,
+        "F | Festas": 2942,
         "E | Black Ofertas com preço": 0,
-        "F | Festas": 3015,
-        "G | Maresia": 4476
+        "D | Esquenta Black": 0,
+        "C | Família e Confiança": 0,
+        "B | Masculino": 0,
+        "A | Vestidos": 0
       }
     },
     "14": {
-      "alcance": 8172,
-      "impressoes": 41078,
+      "alcance": 7976,
+      "impressoes": 38803,
       "grupos": {
-        "A | Vestidos": 0,
-        "B | Masculino": 0,
+        "G | Maresia": 5525,
+        "F | Festas": 3787,
+        "E | Black Ofertas com preço": 455,
+        "D | Esquenta Black": 1331,
         "C | Família e Confiança": 0,
-        "D | Esquenta Black": 2020,
-        "E | Black Ofertas com preço": 990,
-        "F | Festas": 3653,
-        "G | Maresia": 5219
+        "B | Masculino": 0,
+        "A | Vestidos": 0
       }
     },
     "30": {
-      "alcance": 11675,
-      "impressoes": 98470,
+      "alcance": 11651,
+      "impressoes": 96474,
       "grupos": {
-        "A | Vestidos": 0,
-        "B | Masculino": 0,
+        "G | Maresia": 5525,
+        "F | Festas": 3787,
+        "E | Black Ofertas com preço": 3630,
+        "D | Esquenta Black": 5240,
         "C | Família e Confiança": 0,
-        "D | Esquenta Black": 5463,
-        "E | Black Ofertas com preço": 4096,
-        "F | Festas": 3653,
-        "G | Maresia": 5219
+        "B | Masculino": 0,
+        "A | Vestidos": 0
       }
     },
     "mes": {
-      "alcance": 5783,
-      "impressoes": 20459,
+      "alcance": 6196,
+      "impressoes": 22359,
       "grupos": {
-        "A | Vestidos": 0,
-        "B | Masculino": 0,
-        "C | Família e Confiança": 0,
-        "D | Esquenta Black": 0,
+        "G | Maresia": 4779,
+        "F | Festas": 3202,
         "E | Black Ofertas com preço": 0,
-        "F | Festas": 3015,
-        "G | Maresia": 4476
+        "D | Esquenta Black": 0,
+        "C | Família e Confiança": 0,
+        "B | Masculino": 0,
+        "A | Vestidos": 0
       }
     },
     "tudo": {
-      "alcance": 26690,
-      "impressoes": 189972,
+      "alcance": 26825,
+      "impressoes": 191872,
       "grupos": {
-        "A | Vestidos": 5527,
-        "B | Masculino": 14904,
-        "C | Família e Confiança": 6479,
-        "D | Esquenta Black": 5913,
+        "G | Maresia": 5525,
+        "F | Festas": 3787,
         "E | Black Ofertas com preço": 4809,
-        "F | Festas": 3653,
-        "G | Maresia": 5219
+        "D | Esquenta Black": 5913,
+        "C | Família e Confiança": 6479,
+        "B | Masculino": 14904,
+        "A | Vestidos": 5527
       }
     }
   }
