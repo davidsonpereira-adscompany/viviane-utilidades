@@ -6,8 +6,8 @@ WrapStyle: 0
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Leg,Arial,54,&H00FFFFFF,&H00FFFFFF,&H50262026,&H00000000,-1,0,0,0,100,100,0.5,0,1,1.6,0,2,90,90,690,1
-Style: Lil,Arial,54,&H00D7C3E6,&H00FFFFFF,&H50262026,&H00000000,-1,0,0,0,100,100,0.5,0,1,1.6,0,2,90,90,690,1
+Style: Leg,Arial,54,&H00FFFFFF,&H00FFFFFF,&H50262026,&H00000000,-1,0,0,0,100,100,0.5,0,1,1.6,0,2,90,90,850,1
+Style: Lil,Arial,54,&H00D7C3E6,&H00FFFFFF,&H50262026,&H00000000,-1,0,0,0,100,100,0.5,0,1,1.6,0,2,90,90,850,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
