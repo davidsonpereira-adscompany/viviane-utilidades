@@ -55,3 +55,8 @@ Toque no botão, chame no WhatsApp e a gente separa o seu tamanho antes que acab
 
 ## No ar (08/12/2026)
 - F2 → anúncio `23860292545250795` (criativo 1750901336629275, vídeo 1711089923725297, capa ed61c0b9dc8831cbdaa0943a4878f882), grupo F, ao lado do F1. Aprovado pelo Davidson em 08/12.
+
+## F2 v4 · Reel Vestido rosa 3 cores — NO AR (15/12/2026)
+- Anúncio `23860371789580795` (criativo 1509433371119191, vídeo 1457506913032358, capa 3919bfd96af4e556fd926a843925d45c), grupo F. Mesma copy, título e mensagem do F2.
+- F2 antigo `23860292545250795` PAUSADO em 15/12 (R$ 125,33 → 2 conversas na semana 08–14/12).
+- Vídeo: 21 s, abertura cortada, gancho "VESTIDO DE FESTA / EM 3 CORES", etiqueta Fim de Ano, botão WhatsApp abaixo da legenda, tudo dentro da zona segura dos Reels. Fonte: `reels/reel-vestido-rosa-v4__9x16.mp4`.
