@@ -60,3 +60,20 @@ Toque no botão, chame no WhatsApp e a gente separa o seu tamanho antes que acab
 - Anúncio `23860371789580795` (criativo 1509433371119191, vídeo 1457506913032358, capa 3919bfd96af4e556fd926a843925d45c), grupo F. Mesma copy, título e mensagem do F2.
 - F2 antigo `23860292545250795` PAUSADO em 15/12 (R$ 125,33 → 2 conversas na semana 08–14/12).
 - Vídeo: 21 s, abertura cortada, gancho "VESTIDO DE FESTA / EM 3 CORES", etiqueta Fim de Ano, botão WhatsApp abaixo da legenda, tudo dentro da zona segura dos Reels. Fonte: `reels/reel-vestido-rosa-v4__9x16.mp4`.
+
+## F1 Reta final · Carrossel Festas — NO AR (15/12/2026)
+
+- Anúncio: 23860372831890795 (grupo F 23860165868840795), criativo 1248399107717451
+- Mesmos 8 cartões do F1 original (hashes iguais), mesmo link do WhatsApp, botão WhatsApp, melhorias automáticas desligadas
+- F1 original (23860165901610795) segue ativo ao lado
+
+**Texto principal (com quebras de parágrafo):**
+
+Ainda dá tempo de chegar na festa com o look certo. 🎄
+
+Confraternização, ceia, réveillon: vestidos de festa e conjuntos de alfaiataria prontos na loja, no seu tamanho, sem esperar entrega.
+
+Toque no botão, chame no WhatsApp e a gente separa o seu antes do dia 24.
+
+**Título:** Look de festa pronto na hora, até 24/12
+**Descrição:** Chame no WhatsApp e garanta o seu
